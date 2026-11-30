@@ -5,6 +5,15 @@
 I fix bugs and ship tested changes in other people's security, OSINT and developer tooling. Most of the work is Python, Go and TypeScript.
 
 > [!TIP]
+>
+> <table>
+> <tr>
+> <td width="53%" valign="top"><sub>Last played</sub><br><br><a href="https://music.apple.com/gb/album/the-nights-single/1444287107"><img src="https://github.com/hakarrr/hakarrr/blob/main/assets/avicii-the-nights-cover.jpg?raw=true" width="64" align="left" alt="The Nights single cover art"></a><strong>The Nights</strong><br>Avicii</td>
+> <td width="47%" align="right" valign="top"><img src="https://github.com/hakarrr/hakarrr/blob/main/assets/keep-creating-notebook.png?raw=true" width="420" alt="Notebook with the words keep creating, even if it looks like sh!t."></td>
+> </tr>
+> </table>
+
+> [!TIP]
 > ![merged PRs](https://img.shields.io/badge/merged_PRs-128-2ea44f) ![open PRs](https://img.shields.io/badge/open_PRs-53-1f6feb) ![repos](https://img.shields.io/badge/repos-47-8957e5)<br>
 > <sub>Counts as of Nov 30, 2026, upstream repositories only.</sub><br>
 > [All merged PRs →](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Ahakarrr&type=pullrequests)
