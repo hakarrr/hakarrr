@@ -14,7 +14,7 @@ I contribute bug fixes to other people's security, OSINT and developer tooling. 
 > [!TIP]
 >
 > <sub>Last played:</sub><br>
-> <a href="https://music.apple.com/gb/album/the-nights-single/1444287107"><img src="https://github.com/hakarrr/hakarrr/blob/main/assets/music-card.svg?raw=true" width="400" alt="Last played: The Nights by Avicii"></a>&nbsp;&nbsp;<img src="https://github.com/hakarrr/hakarrr/blob/main/assets/stay-rare.jpg?raw=true" width="240" align="right" alt="Stay rare. Most are copies.">
+> <a href="https://music.apple.com/gb/album/the-nights-single/1444287107"><img src="https://github.com/hakarrr/hakarrr/blob/main/assets/music-card.svg?raw=true" height="143" alt="Last played: The Nights by Avicii"></a>&nbsp;&nbsp;<img src="https://github.com/hakarrr/hakarrr/blob/main/assets/stay-rare.jpg?raw=true" height="143" alt="Stay rare. Most are copies.">
 
 ### Achievements
 
