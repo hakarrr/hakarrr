@@ -25,14 +25,17 @@ I contribute bug fixes to other people's security, OSINT and developer tooling. 
 <br>
 
 <p>
-  <strong>128</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>47</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<strong>33</strong> in Maigret&nbsp;&nbsp;·&nbsp;&nbsp;<strong>9</strong> in Marked&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of November 30, 2026</sub>
+  <strong>150</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>48</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<strong>45</strong> in Maigret&nbsp;&nbsp;·&nbsp;&nbsp;<strong>12</strong> in Marked&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 1, 2026</sub>
 </p>
 
 <table>
   <tr>
     <td width="72" align="center"><a href="https://github.com/soxoj/maigret"><img src="https://github.com/soxoj.png?size=112" width="56" height="56" loading="lazy" alt="Maigret logo"></a></td>
-    <td><strong>Maigret</strong> · 33 merged PRs<br>
+    <td><strong>Maigret</strong> · 45 merged PRs<br>
       <a href="https://github.com/soxoj/maigret/pull/3556"><code>#3556</code></a> · Web UI POST routes now require a CSRF token<br>
+      <a href="https://github.com/soxoj/maigret/pull/3531"><code>#3531</code></a> · Untrusted values are escaped in the Markdown report<br>
+      <a href="https://github.com/soxoj/maigret/pull/3585"><code>#3585</code></a> · A malformed links field no longer loses a found account<br>
+      <a href="https://github.com/soxoj/maigret/pull/3584"><code>#3584</code></a> · A failed web search is shown as failed, and each username is searched once<br>
       <a href="https://github.com/soxoj/maigret/pull/3447"><code>#3447</code></a> · Confirmed profiles are kept when optional enrichment times out<br>
       <a href="https://github.com/soxoj/maigret/pull/3448"><code>#3448</code></a> · Cookie files are passed on to TLS-impersonated profile checks<br>
       <a href="https://github.com/soxoj/maigret/pull/3439"><code>#3439</code></a> · The previous XMind report survives a failed regeneration<br>
@@ -45,12 +48,7 @@ I contribute bug fixes to other people's security, OSINT and developer tooling. 
       <a href="https://github.com/soxoj/maigret/pull/3451"><code>#3451</code></a> · Preserve AI analysis across SSE event boundaries<br>
       <a href="https://github.com/soxoj/maigret/pull/3449"><code>#3449</code></a> · Preserve distinct identifier types throughout CLI traversal<br>
       <a href="https://github.com/soxoj/maigret/pull/3446"><code>#3446</code></a> · Keep live scans controllable after stream disconnects<br>
-      <a href="https://github.com/soxoj/maigret/pull/3445"><code>#3445</code></a> · Keep web results usable without the optional PDF backend<br>
-      <a href="https://github.com/soxoj/maigret/pull/3441"><code>#3441</code></a> · Reject non-object settings JSON with a clear startup error<br>
-      <a href="https://github.com/soxoj/maigret/pull/3437"><code>#3437</code></a> · Reject negative retry budgets before starting checks<br>
-      <a href="https://github.com/soxoj/maigret/pull/3435"><code>#3435</code></a> · Reject worker counts that silently skip all checks<br>
-      <a href="https://github.com/soxoj/maigret/pull/3433"><code>#3433</code></a> · Tolerate unusable updater state during startup<br>
-      <sub>+ 15 more: <a href="https://github.com/soxoj/maigret/pull/3431"><code>#3431</code></a> · <a href="https://github.com/soxoj/maigret/pull/3429"><code>#3429</code></a> · <a href="https://github.com/soxoj/maigret/pull/3427"><code>#3427</code></a> · <a href="https://github.com/soxoj/maigret/pull/3425"><code>#3425</code></a> · <a href="https://github.com/soxoj/maigret/pull/3423"><code>#3423</code></a> · <a href="https://github.com/soxoj/maigret/pull/3421"><code>#3421</code></a> · <a href="https://github.com/soxoj/maigret/pull/3407"><code>#3407</code></a> · <a href="https://github.com/soxoj/maigret/pull/3406"><code>#3406</code></a> · <a href="https://github.com/soxoj/maigret/pull/3405"><code>#3405</code></a> · <a href="https://github.com/soxoj/maigret/pull/3404"><code>#3404</code></a> · <a href="https://github.com/soxoj/maigret/pull/3403"><code>#3403</code></a> · <a href="https://github.com/soxoj/maigret/pull/3399"><code>#3399</code></a> · <a href="https://github.com/soxoj/maigret/pull/3342"><code>#3342</code></a> · <a href="https://github.com/soxoj/maigret/pull/3341"><code>#3341</code></a> · <a href="https://github.com/soxoj/maigret/pull/3340"><code>#3340</code></a>&nbsp;<br></sub><br>
+      <sub>+ 29 more: <a href="https://github.com/soxoj/maigret/pull/3596"><code>#3596</code></a> · <a href="https://github.com/soxoj/maigret/pull/3586"><code>#3586</code></a> · <a href="https://github.com/soxoj/maigret/pull/3582"><code>#3582</code></a> · <a href="https://github.com/soxoj/maigret/pull/3581"><code>#3581</code></a> · <a href="https://github.com/soxoj/maigret/pull/3580"><code>#3580</code></a> · <a href="https://github.com/soxoj/maigret/pull/3579"><code>#3579</code></a> · <a href="https://github.com/soxoj/maigret/pull/3576"><code>#3576</code></a> · <a href="https://github.com/soxoj/maigret/pull/3575"><code>#3575</code></a> · <a href="https://github.com/soxoj/maigret/pull/3574"><code>#3574</code></a> · <a href="https://github.com/soxoj/maigret/pull/3445"><code>#3445</code></a> · <a href="https://github.com/soxoj/maigret/pull/3441"><code>#3441</code></a> · <a href="https://github.com/soxoj/maigret/pull/3437"><code>#3437</code></a> · <a href="https://github.com/soxoj/maigret/pull/3435"><code>#3435</code></a> · <a href="https://github.com/soxoj/maigret/pull/3433"><code>#3433</code></a> · <a href="https://github.com/soxoj/maigret/pull/3431"><code>#3431</code></a> · <a href="https://github.com/soxoj/maigret/pull/3429"><code>#3429</code></a> · <a href="https://github.com/soxoj/maigret/pull/3427"><code>#3427</code></a> · <a href="https://github.com/soxoj/maigret/pull/3425"><code>#3425</code></a> · <a href="https://github.com/soxoj/maigret/pull/3423"><code>#3423</code></a> · <a href="https://github.com/soxoj/maigret/pull/3421"><code>#3421</code></a> · <a href="https://github.com/soxoj/maigret/pull/3407"><code>#3407</code></a> · <a href="https://github.com/soxoj/maigret/pull/3406"><code>#3406</code></a> · <a href="https://github.com/soxoj/maigret/pull/3405"><code>#3405</code></a> · <a href="https://github.com/soxoj/maigret/pull/3404"><code>#3404</code></a> · <a href="https://github.com/soxoj/maigret/pull/3403"><code>#3403</code></a> · <a href="https://github.com/soxoj/maigret/pull/3399"><code>#3399</code></a> · <a href="https://github.com/soxoj/maigret/pull/3342"><code>#3342</code></a> · <a href="https://github.com/soxoj/maigret/pull/3341"><code>#3341</code></a> · <a href="https://github.com/soxoj/maigret/pull/3340"><code>#3340</code></a>&nbsp;<br></sub><br>
       <sub>Python · OSINT · false-positive site checks · web UI · reports</sub>
     </td>
   </tr>
@@ -70,7 +68,9 @@ I contribute bug fixes to other people's security, OSINT and developer tooling. 
   </tr>
   <tr>
     <td width="72" align="center"><a href="https://github.com/career-ops-hq/career-ops"><img src="https://github.com/career-ops-hq.png?size=112" width="56" height="56" loading="lazy" alt="career-ops logo"></a></td>
-    <td><strong>career-ops</strong> · 8 merged PRs<br>
+    <td><strong>career-ops</strong> · 10 merged PRs<br>
+      <a href="https://github.com/career-ops-hq/career-ops/pull/8061"><code>#8061</code></a> · Web: an application&#x27;s follow-up questions are answered from the job page<br>
+      <a href="https://github.com/career-ops-hq/career-ops/pull/7820"><code>#7820</code></a> · Local JD offers are kept in the pipeline and scan history<br>
       <a href="https://github.com/career-ops-hq/career-ops/pull/7250"><code>#7250</code></a> · Update validates the target manifest&#x27;s user paths and guards the fallback checkout<br>
       <a href="https://github.com/career-ops-hq/career-ops/pull/7247"><code>#7247</code></a> · Interactive update steps run in the updater&#x27;s target checkout<br>
       <a href="https://github.com/career-ops-hq/career-ops/pull/7147"><code>#7147</code></a> · Lists CV skills the job description never names<br>
@@ -84,7 +84,10 @@ I contribute bug fixes to other people's security, OSINT and developer tooling. 
   </tr>
   <tr>
     <td width="72" align="center"><a href="https://github.com/markedjs/marked"><img src="https://github.com/markedjs.png?size=112" width="56" height="56" loading="lazy" alt="Marked logo"></a></td>
-    <td><strong>Marked</strong> · 9 merged PRs<br>
+    <td><strong>Marked</strong> · 12 merged PRs<br>
+      <a href="https://github.com/markedjs/marked/pull/4259"><code>#4259</code></a> · Distinct internal whitespace is kept in reference labels<br>
+      <a href="https://github.com/markedjs/marked/pull/4251"><code>#4251</code></a> · Unicode-only content lines are kept in setext headings<br>
+      <a href="https://github.com/markedjs/marked/pull/4245"><code>#4245</code></a> · Non-ASCII whitespace is preserved in code info metadata<br>
       <a href="https://github.com/markedjs/marked/pull/4249"><code>#4249</code></a> · Unicode whitespace is kept in inline link destinations<br>
       <a href="https://github.com/markedjs/marked/pull/4241"><code>#4241</code></a> · Trailing tabs are allowed after closing code fences<br>
       <a href="https://github.com/markedjs/marked/pull/4232"><code>#4232</code></a> · Literal entities survive in image alt text<br>
@@ -99,7 +102,11 @@ I contribute bug fixes to other people's security, OSINT and developer tooling. 
   </tr>
   <tr>
     <td width="72" align="center"><a href="https://github.com/tsparticles/tsparticles"><img src="https://github.com/tsparticles.png?size=112" width="56" height="56" loading="lazy" alt="tsParticles logo"></a></td>
-    <td><strong>tsParticles</strong> · 8 merged PRs<br>
+    <td><strong>tsParticles</strong> · 12 merged PRs<br>
+      <a href="https://github.com/tsparticles/tsparticles/pull/6024"><code>#6024</code></a> · Trail applies colorCoords when only the y weight is set<br>
+      <a href="https://github.com/tsparticles/tsparticles/pull/6023"><code>#6023</code></a> · Rectangle div bounce uses the real div bounds<br>
+      <a href="https://github.com/tsparticles/tsparticles/pull/6022"><code>#6022</code></a> · OutMode.none skips destroy on both distance axes<br>
+      <a href="https://github.com/tsparticles/tsparticles/pull/6008"><code>#6008</code></a> · Tap and long tap are told apart using stored touch timestamps<br>
       <a href="https://github.com/tsparticles/tsparticles/pull/6015"><code>#6015</code></a> · Circle.intersects no longer returns true for separated rectangles<br>
       <a href="https://github.com/tsparticles/tsparticles/pull/5962"><code>#5962</code></a> · Queued resize work is cancelled when a container stops<br>
       <a href="https://github.com/tsparticles/tsparticles/pull/5963"><code>#5963</code></a> · Event dispatch stays stable when listeners unsubscribe<br>
