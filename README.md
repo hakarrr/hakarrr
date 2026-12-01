@@ -22,18 +22,22 @@ I contribute bug fixes to other people's security, OSINT and developer tooling. 
 
 ### PR Speedrun
 
+<!-- live:speedrun -->
 <p>
   <strong>151</strong> merged PRs in <strong>38 days</strong>&nbsp;&nbsp;·&nbsp;&nbsp;<strong>4.0</strong> per day&nbsp;&nbsp;·&nbsp;&nbsp;<strong>27.8</strong> per week<br>
   <sub>October 25 to December 1, 2026, from the first merge to today. Merged PRs only, counted from GitHub.</sub>
 </p>
+<!-- /live:speedrun -->
 
 <details open>
 <summary><strong>Selected upstream work</strong></summary>
 <br>
 
+<!-- live:summary -->
 <p>
   <strong>151</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>48</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<strong>45</strong> in Maigret&nbsp;&nbsp;·&nbsp;&nbsp;<strong>12</strong> in Marked&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 1, 2026</sub>
 </p>
+<!-- /live:summary -->
 
 <table>
   <tr>
