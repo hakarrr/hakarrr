@@ -20,12 +20,19 @@ I contribute bug fixes to other people's security, OSINT and developer tooling. 
 
 <a href="https://github.com/hakarrr?tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-bronze-a37accb528d1.png" width="84" alt="Pull Shark"></a> <a href="https://github.com/hakarrr?tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="84" alt="YOLO"></a> <a href="https://github.com/hakarrr?tab=achievements"><img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="84" alt="Quickdraw"></a> <a href="https://github.com/hakarrr?tab=achievements"><img src="https://github.githubassets.com/assets/pair-extraordinaire-silver-a0b2b472348c.png" width="84" alt="Pair Extraordinaire"></a>
 
+### PR Speedrun
+
+<p>
+  <strong>151</strong> merged PRs in <strong>38 days</strong>&nbsp;&nbsp;·&nbsp;&nbsp;<strong>4.0</strong> per day&nbsp;&nbsp;·&nbsp;&nbsp;<strong>27.8</strong> per week<br>
+  <sub>October 25 to December 1, 2026, from the first merge to today. Merged PRs only, counted from GitHub.</sub>
+</p>
+
 <details open>
 <summary><strong>Selected upstream work</strong></summary>
 <br>
 
 <p>
-  <strong>150</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>48</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<strong>45</strong> in Maigret&nbsp;&nbsp;·&nbsp;&nbsp;<strong>12</strong> in Marked&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 1, 2026</sub>
+  <strong>151</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>48</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<strong>45</strong> in Maigret&nbsp;&nbsp;·&nbsp;&nbsp;<strong>12</strong> in Marked&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 1, 2026</sub>
 </p>
 
 <table>
@@ -68,7 +75,8 @@ I contribute bug fixes to other people's security, OSINT and developer tooling. 
   </tr>
   <tr>
     <td width="72" align="center"><a href="https://github.com/career-ops-hq/career-ops"><img src="https://github.com/career-ops-hq.png?size=112" width="56" height="56" loading="lazy" alt="career-ops logo"></a></td>
-    <td><strong>career-ops</strong> · 10 merged PRs<br>
+    <td><strong>career-ops</strong> · 11 merged PRs<br>
+      <a href="https://github.com/career-ops-hq/career-ops/pull/7251"><code>#7251</code></a> · Local plugins and the lock are preserved across updates<br>
       <a href="https://github.com/career-ops-hq/career-ops/pull/8061"><code>#8061</code></a> · Web: an application&#x27;s follow-up questions are answered from the job page<br>
       <a href="https://github.com/career-ops-hq/career-ops/pull/7820"><code>#7820</code></a> · Local JD offers are kept in the pipeline and scan history<br>
       <a href="https://github.com/career-ops-hq/career-ops/pull/7250"><code>#7250</code></a> · Update validates the target manifest&#x27;s user paths and guards the fallback checkout<br>
