@@ -24,7 +24,7 @@ I contribute bug fixes to other people's security, OSINT and developer tooling. 
 
 <!-- live:speedrun -->
 <p>
-  <strong>151</strong> merged PRs in <strong>38 days</strong>&nbsp;&nbsp;·&nbsp;&nbsp;<strong>4.0</strong> per day&nbsp;&nbsp;·&nbsp;&nbsp;<strong>27.8</strong> per week<br>
+  <strong>155</strong> merged PRs in <strong>38 days</strong>&nbsp;&nbsp;·&nbsp;&nbsp;<strong>4.1</strong> per day&nbsp;&nbsp;·&nbsp;&nbsp;<strong>28.6</strong> per week<br>
   <sub>October 25 to December 1, 2026, from the first merge to today. Merged PRs only, counted from GitHub.</sub>
 </p>
 <!-- /live:speedrun -->
@@ -35,14 +35,14 @@ I contribute bug fixes to other people's security, OSINT and developer tooling. 
 
 <!-- live:summary -->
 <p>
-  <strong>151</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>48</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<strong>45</strong> in Maigret&nbsp;&nbsp;·&nbsp;&nbsp;<strong>12</strong> in Marked&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 1, 2026</sub>
+  <strong>155</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>48</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<strong>48</strong> in Maigret&nbsp;&nbsp;·&nbsp;&nbsp;<strong>13</strong> in tsParticles&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 1, 2026</sub>
 </p>
 <!-- /live:summary -->
 
 <table>
   <tr>
     <td width="72" align="center"><a href="https://github.com/soxoj/maigret"><img src="https://github.com/soxoj.png?size=112" width="56" height="56" loading="lazy" alt="Maigret logo"></a></td>
-    <td><strong>Maigret</strong> · 45 merged PRs<br>
+    <td><strong>Maigret</strong> · 48 merged PRs<br>
       <a href="https://github.com/soxoj/maigret/pull/3556"><code>#3556</code></a> · Web UI POST routes now require a CSRF token<br>
       <a href="https://github.com/soxoj/maigret/pull/3531"><code>#3531</code></a> · Untrusted values are escaped in the Markdown report<br>
       <a href="https://github.com/soxoj/maigret/pull/3585"><code>#3585</code></a> · A malformed links field no longer loses a found account<br>
@@ -114,7 +114,7 @@ I contribute bug fixes to other people's security, OSINT and developer tooling. 
   </tr>
   <tr>
     <td width="72" align="center"><a href="https://github.com/tsparticles/tsparticles"><img src="https://github.com/tsparticles.png?size=112" width="56" height="56" loading="lazy" alt="tsParticles logo"></a></td>
-    <td><strong>tsParticles</strong> · 12 merged PRs<br>
+    <td><strong>tsParticles</strong> · 13 merged PRs<br>
       <a href="https://github.com/tsparticles/tsparticles/pull/6024"><code>#6024</code></a> · Trail applies colorCoords when only the y weight is set<br>
       <a href="https://github.com/tsparticles/tsparticles/pull/6023"><code>#6023</code></a> · Rectangle div bounce uses the real div bounds<br>
       <a href="https://github.com/tsparticles/tsparticles/pull/6022"><code>#6022</code></a> · OutMode.none skips destroy on both distance axes<br>
