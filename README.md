@@ -1,5 +1,7 @@
 <!-- live:summary -->
-<h2><strong>194</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>57</strong> repositories&nbsp;&nbsp;·&nbsp;&nbsp;<strong>53</strong> Maigret&nbsp;&nbsp;·&nbsp;&nbsp;<strong>40</strong> ProjectDiscovery</h2>
+<p>
+  <strong>327</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>82</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 2, 2026</sub>
+</p>
 <!-- /live:summary -->
 
 <table>
@@ -90,7 +92,7 @@
 <strong>PR Speedrun</strong>
 <!-- live:speedrun -->
 <p>
-  <strong>194</strong> merged PRs in <strong>39 days</strong>&nbsp;&nbsp;·&nbsp;&nbsp;<strong>5.0</strong> per day&nbsp;&nbsp;·&nbsp;&nbsp;<strong>34.8</strong> per week<br>
+  <strong>327</strong> merged PRs in <strong>39 days</strong>&nbsp;&nbsp;·&nbsp;&nbsp;<strong>8.4</strong> per day&nbsp;&nbsp;·&nbsp;&nbsp;<strong>58.7</strong> per week<br>
   <sub>October 25 to December 2, 2026, from the first merge to today. Merged PRs only, counted from GitHub.</sub>
 </p>
 <!-- /live:speedrun -->
