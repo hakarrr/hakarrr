@@ -1,10 +1,3 @@
-<details>
-<summary>PGP Fingerprint:</summary>
-
-<code>7C0D 3AE3 93C0 273A EA33 E07A 7A7B F7DB 6054 CB2E</code>
-
-</details>
-
 ### hakarrr
 
 <!-- live:summary -->
@@ -124,3 +117,10 @@
 ### Find me
 
 [github.com/hakarrr](https://github.com/hakarrr) · [merged PRs](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Ahakarrr&type=pullrequests) · [open PRs](https://github.com/search?q=is%3Apr+is%3Aopen+author%3Ahakarrr&type=pullrequests)
+
+<details>
+<summary>PGP Fingerprint:</summary>
+
+<code>7C0D 3AE3 93C0 273A EA33 E07A 7A7B F7DB 6054 CB2E</code>
+
+</details>
