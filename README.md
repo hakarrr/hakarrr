@@ -7,16 +7,8 @@
 
 ### hakarrr
 
-**Open-source contributor**
-
-I contribute bug fixes to other people's security, OSINT and developer tooling. Most of the work is Python, Go and TypeScript.
-
-### Selected upstream work
-
 <!-- live:summary -->
-<p>
-  <strong>194</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>57</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<strong>53</strong> in Maigret&nbsp;&nbsp;·&nbsp;&nbsp;<strong>40</strong> in ProjectDiscovery&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 2, 2026</sub>
-</p>
+<h2><strong>194</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>57</strong> repositories&nbsp;&nbsp;·&nbsp;&nbsp;<strong>53</strong> Maigret&nbsp;&nbsp;·&nbsp;&nbsp;<strong>40</strong> ProjectDiscovery</h2>
 <!-- /live:summary -->
 
 <table>
