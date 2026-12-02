@@ -1,11 +1,25 @@
 <!-- live:summary -->
 <p>
-  <strong>327</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>82</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 2, 2026</sub>
+  <strong>337</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>83</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 2, 2026</sub>
 </p>
 <!-- /live:summary -->
 
 <table>
   <tr>
+    <td width="50%" valign="top">
+<a href="https://github.com/projectdiscovery"><img src="https://github.com/projectdiscovery.png?size=160" width="56" height="56" align="absmiddle" alt="ProjectDiscovery logo"></a> <a href="https://github.com/projectdiscovery"><strong>ProjectDiscovery</strong></a> · 159 merged PRs · <a href="https://github.com/projectdiscovery/nuclei/stargazers"><img src="https://img.shields.io/github/stars/projectdiscovery/nuclei?style=flat&label=nuclei%20stars&color=ffb700" alt="projectdiscovery/nuclei stars"></a><br>
+  <a href="https://github.com/projectdiscovery/nuclei"><strong>Nuclei</strong></a> · 29 · &#11088; 33.5k<br>
+  <a href="https://github.com/projectdiscovery/nuclei/pull/8093"><code>#8093</code></a> · Cached template verification verdicts are no longer trusted<br>
+  <a href="https://github.com/projectdiscovery/nuclei/pull/8396"><code>#8396</code></a> · Splunk events sent with Content-Length, query values escaped<br>
+  <sub>+ 27 more</sub><br>
+  <a href="https://github.com/projectdiscovery/httpx"><strong>httpx</strong></a> · 9 · &#11088; 10.7k · <a href="https://github.com/projectdiscovery/httpx/pull/2802"><code>#2802</code></a> · <a href="https://github.com/projectdiscovery/httpx/pull/2791"><code>#2791</code></a> · <a href="https://github.com/projectdiscovery/httpx/pull/2789"><code>#2789</code></a><br>
+  <a href="https://github.com/projectdiscovery/proxify"><strong>proxify</strong></a> · 10 · &#11088; 3.1k · <a href="https://github.com/projectdiscovery/proxify/pull/833"><code>#833</code></a> · <a href="https://github.com/projectdiscovery/proxify/pull/832"><code>#832</code></a> · <a href="https://github.com/projectdiscovery/proxify/pull/803"><code>#803</code></a><br>
+  <a href="https://github.com/projectdiscovery/alterx"><strong>alterx</strong></a> · 2 · &#11088; 1k · <a href="https://github.com/projectdiscovery/alterx/pull/342"><code>#342</code></a> · <a href="https://github.com/projectdiscovery/alterx/pull/341"><code>#341</code></a><br>
+  <a href="https://github.com/projectdiscovery/cdncheck"><strong>cdncheck</strong></a> · 4 · &#11088; 1k · <a href="https://github.com/projectdiscovery/cdncheck/pull/565"><code>#565</code></a> · <a href="https://github.com/projectdiscovery/cdncheck/pull/562"><code>#562</code></a><br>
+  <a href="https://github.com/projectdiscovery/mapcidr"><strong>mapcidr</strong></a> · 2 · &#11088; 1.2k · <a href="https://github.com/projectdiscovery/mapcidr/pull/928"><code>#928</code></a> · <a href="https://github.com/projectdiscovery/mapcidr/pull/925"><code>#925</code></a><br>
+  <a href="https://github.com/projectdiscovery/katana"><strong>katana</strong></a> · 6 · &#11088; 17.9k · <a href="https://github.com/projectdiscovery/rawhttp"><strong>rawhttp</strong></a> · 2 · &#11088; 167 · <a href="https://github.com/projectdiscovery/urlfinder"><strong>urlfinder</strong></a> · 4 · &#11088; 927<br>
+<sub>Go · scanner · HTTP probing · proxy · crawler · subnet math</sub>
+    </td>
     <td width="50%" valign="top">
 <a href="https://github.com/soxoj/maigret"><img src="https://github.com/soxoj.png?size=160" width="56" height="56" align="absmiddle" alt="Maigret logo"></a> <a href="https://github.com/soxoj/maigret"><strong>Maigret</strong></a> · 53 merged PRs · <a href="https://github.com/soxoj/maigret/stargazers"><img src="https://img.shields.io/github/stars/soxoj/maigret?style=flat&label=stars&color=ffb700" alt="soxoj/maigret stars"></a><br>
   <a href="https://github.com/soxoj/maigret/pull/3556"><code>#3556</code></a> · Web UI POST routes now require a CSRF token<br>
@@ -18,31 +32,17 @@
   <sub>+ 40 more</sub><br>
 <sub>Python · OSINT · false-positive site checks · reports</sub>
     </td>
-    <td width="50%" valign="top">
-<a href="https://github.com/projectdiscovery"><img src="https://github.com/projectdiscovery.png?size=160" width="56" height="56" align="absmiddle" alt="ProjectDiscovery logo"></a> <a href="https://github.com/projectdiscovery"><strong>ProjectDiscovery</strong></a> · 40 merged PRs · <a href="https://github.com/projectdiscovery/nuclei/stargazers"><img src="https://img.shields.io/github/stars/projectdiscovery/nuclei?style=flat&label=nuclei%20stars&color=ffb700" alt="projectdiscovery/nuclei stars"></a><br>
-  <a href="https://github.com/projectdiscovery/nuclei"><strong>Nuclei</strong></a> · 21 · &#11088; 33.5k<br>
-  <a href="https://github.com/projectdiscovery/nuclei/pull/8093"><code>#8093</code></a> · Cached template verification verdicts are no longer trusted<br>
-  <a href="https://github.com/projectdiscovery/nuclei/pull/8396"><code>#8396</code></a> · Splunk events sent with Content-Length, query values escaped<br>
-  <sub>+ 19 more</sub><br>
-  <a href="https://github.com/projectdiscovery/httpx"><strong>httpx</strong></a> · 6 · &#11088; 10.7k · <a href="https://github.com/projectdiscovery/httpx/pull/2802"><code>#2802</code></a> · <a href="https://github.com/projectdiscovery/httpx/pull/2791"><code>#2791</code></a> · <a href="https://github.com/projectdiscovery/httpx/pull/2789"><code>#2789</code></a><br>
-  <a href="https://github.com/projectdiscovery/proxify"><strong>proxify</strong></a> · 4 · &#11088; 3.1k · <a href="https://github.com/projectdiscovery/proxify/pull/833"><code>#833</code></a> · <a href="https://github.com/projectdiscovery/proxify/pull/832"><code>#832</code></a> · <a href="https://github.com/projectdiscovery/proxify/pull/803"><code>#803</code></a><br>
-  <a href="https://github.com/projectdiscovery/alterx"><strong>alterx</strong></a> · 2 · &#11088; 1k · <a href="https://github.com/projectdiscovery/alterx/pull/342"><code>#342</code></a> · <a href="https://github.com/projectdiscovery/alterx/pull/341"><code>#341</code></a><br>
-  <a href="https://github.com/projectdiscovery/cdncheck"><strong>cdncheck</strong></a> · 2 · &#11088; 1k · <a href="https://github.com/projectdiscovery/cdncheck/pull/565"><code>#565</code></a> · <a href="https://github.com/projectdiscovery/cdncheck/pull/562"><code>#562</code></a><br>
-  <a href="https://github.com/projectdiscovery/mapcidr"><strong>mapcidr</strong></a> · 2 · &#11088; 1.2k · <a href="https://github.com/projectdiscovery/mapcidr/pull/928"><code>#928</code></a> · <a href="https://github.com/projectdiscovery/mapcidr/pull/925"><code>#925</code></a><br>
-  <a href="https://github.com/projectdiscovery/katana"><strong>katana</strong></a> · 1 · &#11088; 17.9k · <a href="https://github.com/projectdiscovery/rawhttp"><strong>rawhttp</strong></a> · 1 · &#11088; 167 · <a href="https://github.com/projectdiscovery/urlfinder"><strong>urlfinder</strong></a> · 1 · &#11088; 927<br>
-<sub>Go · scanner · HTTP probing · proxy · crawler · subnet math</sub>
-    </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-<a href="https://github.com/career-ops-hq/career-ops"><img src="https://github.com/career-ops-hq.png?size=160" width="56" height="56" align="absmiddle" alt="career-ops logo"></a> <a href="https://github.com/career-ops-hq/career-ops"><strong>career-ops</strong></a> · 11 merged PRs · <a href="https://github.com/career-ops-hq/career-ops/stargazers"><img src="https://img.shields.io/github/stars/career-ops-hq/career-ops?style=flat&label=stars&color=ffb700" alt="career-ops-hq/career-ops stars"></a><br>
+<a href="https://github.com/career-ops-hq/career-ops"><img src="https://github.com/career-ops-hq.png?size=160" width="56" height="56" align="absmiddle" alt="career-ops logo"></a> <a href="https://github.com/career-ops-hq/career-ops"><strong>career-ops</strong></a> · 25 merged PRs · <a href="https://github.com/career-ops-hq/career-ops/stargazers"><img src="https://img.shields.io/github/stars/career-ops-hq/career-ops?style=flat&label=stars&color=ffb700" alt="career-ops-hq/career-ops stars"></a><br>
   <a href="https://github.com/career-ops-hq/career-ops/pull/7251"><code>#7251</code></a> · Local plugins and the lock are preserved across updates<br>
   <a href="https://github.com/career-ops-hq/career-ops/pull/7250"><code>#7250</code></a> · Update validates the target manifest&#x27;s user paths<br>
   <a href="https://github.com/career-ops-hq/career-ops/pull/7247"><code>#7247</code></a> · Interactive update steps run in the updater&#x27;s target checkout<br>
 <sub>Node · CLI · job-search tooling · updater</sub>
     </td>
     <td width="50%" valign="top">
-<a href="https://github.com/radareorg/radare2"><img src="https://github.com/radareorg.png?size=160" width="56" height="56" align="absmiddle" alt="radare2 logo"></a> <a href="https://github.com/radareorg/radare2"><strong>radare2</strong></a> · 7 merged PRs · <a href="https://github.com/radareorg/radare2/stargazers"><img src="https://img.shields.io/github/stars/radareorg/radare2?style=flat&label=stars&color=ffb700" alt="radareorg/radare2 stars"></a><br>
+<a href="https://github.com/radareorg/radare2"><img src="https://github.com/radareorg.png?size=160" width="56" height="56" align="absmiddle" alt="radare2 logo"></a> <a href="https://github.com/radareorg/radare2"><strong>radare2</strong></a> · 12 merged PRs · <a href="https://github.com/radareorg/radare2/stargazers"><img src="https://img.shields.io/github/stars/radareorg/radare2?style=flat&label=stars&color=ffb700" alt="radareorg/radare2 stars"></a><br>
   <a href="https://github.com/radareorg/radare2/pull/27419"><code>#27419</code></a> · Lists a relocatable&#x27;s NOBITS symbols that have no file offset<br>
   <a href="https://github.com/radareorg/radare2/pull/27420"><code>#27420</code></a> · Lists the defined symbols of a Mach-O relocatable<br>
   <a href="https://github.com/radareorg/radare2/pull/27405"><code>#27405</code></a> · Fixes a 152-byte leak when a static plugin is rejected<br>
@@ -92,7 +92,7 @@
 <strong>PR Speedrun</strong>
 <!-- live:speedrun -->
 <p>
-  <strong>327</strong> merged PRs in <strong>39 days</strong>&nbsp;&nbsp;·&nbsp;&nbsp;<strong>8.4</strong> per day&nbsp;&nbsp;·&nbsp;&nbsp;<strong>58.7</strong> per week<br>
+  <strong>337</strong> merged PRs in <strong>39 days</strong>&nbsp;&nbsp;·&nbsp;&nbsp;<strong>8.6</strong> per day&nbsp;&nbsp;·&nbsp;&nbsp;<strong>60.5</strong> per week<br>
   <sub>October 25 to December 2, 2026, from the first merge to today. Merged PRs only, counted from GitHub.</sub>
 </p>
 <!-- /live:speedrun -->
