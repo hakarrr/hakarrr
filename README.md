@@ -1,6 +1,6 @@
 <!-- live:summary -->
 <p>
-  <strong>373</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>83</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 3, 2026</sub>
+  <strong>374</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>83</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 3, 2026</sub>
 </p>
 <!-- /live:summary -->
 
@@ -42,7 +42,7 @@
 <sub>Node · CLI · job-search tooling · updater</sub>
     </td>
     <td width="50%" valign="top">
-<a href="https://github.com/radareorg/radare2"><img src="https://github.com/radareorg.png?size=160" width="56" height="56" align="absmiddle" alt="radare2 logo"></a> <a href="https://github.com/radareorg/radare2"><strong>radare2</strong></a> · 43 merged PRs · <a href="https://github.com/radareorg/radare2/stargazers"><img src="https://img.shields.io/github/stars/radareorg/radare2?style=flat&label=stars&color=ffb700" alt="radareorg/radare2 stars"></a><br>
+<a href="https://github.com/radareorg/radare2"><img src="https://github.com/radareorg.png?size=160" width="56" height="56" align="absmiddle" alt="radare2 logo"></a> <a href="https://github.com/radareorg/radare2"><strong>radare2</strong></a> · 44 merged PRs · <a href="https://github.com/radareorg/radare2/stargazers"><img src="https://img.shields.io/github/stars/radareorg/radare2?style=flat&label=stars&color=ffb700" alt="radareorg/radare2 stars"></a><br>
   <a href="https://github.com/radareorg/radare2/pull/27419"><code>#27419</code></a> · Lists a relocatable&#x27;s NOBITS symbols that have no file offset<br>
   <a href="https://github.com/radareorg/radare2/pull/27420"><code>#27420</code></a> · Lists the defined symbols of a Mach-O relocatable<br>
   <a href="https://github.com/radareorg/radare2/pull/27405"><code>#27405</code></a> · Fixes a 152-byte leak when a static plugin is rejected<br>
@@ -92,7 +92,7 @@
 <strong>PR Speedrun</strong>
 <!-- live:speedrun -->
 <p>
-  <strong>373</strong> merged PRs in <strong>40 days</strong>&nbsp;&nbsp;·&nbsp;&nbsp;<strong>9.3</strong> per day&nbsp;&nbsp;·&nbsp;&nbsp;<strong>65.3</strong> per week<br>
+  <strong>374</strong> merged PRs in <strong>40 days</strong>&nbsp;&nbsp;·&nbsp;&nbsp;<strong>9.3</strong> per day&nbsp;&nbsp;·&nbsp;&nbsp;<strong>65.5</strong> per week<br>
   <sub>October 25 to December 3, 2026, from the first merge to today. Merged PRs only, counted from GitHub.</sub>
 </p>
 <!-- /live:speedrun -->
