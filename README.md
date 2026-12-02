@@ -46,7 +46,17 @@ I contribute bug fixes to other people's security, OSINT and developer tooling. 
   <a href="https://github.com/soxoj/maigret/pull/3556"><code>#3556</code></a> · Web UI POST routes now require a CSRF token<br>
   <a href="https://github.com/soxoj/maigret/pull/3531"><code>#3531</code></a> · Untrusted values are escaped in the Markdown report<br>
   <a href="https://github.com/soxoj/maigret/pull/3585"><code>#3585</code></a> · A malformed links field no longer loses a found account<br>
-  <sub>+ 50 more</sub><br>
+  <a href="https://github.com/soxoj/maigret/pull/3584"><code>#3584</code></a> · A failed web search shows as failed, and each username is searched once<br>
+  <a href="https://github.com/soxoj/maigret/pull/3586"><code>#3586</code></a> · Usernames are detected in links for sites with a prefix-style regexCheck<br>
+  <a href="https://github.com/soxoj/maigret/pull/3566"><code>#3566</code></a> · An unknown response charset falls back to UTF-8<br>
+  <a href="https://github.com/soxoj/maigret/pull/3530"><code>#3530</code></a> · Query and fragment are kept out of a username detected from a profile link<br>
+  <a href="https://github.com/soxoj/maigret/pull/3582"><code>#3582</code></a> · Country is detected from country_code and locale values in the report<br>
+  <a href="https://github.com/soxoj/maigret/pull/3454"><code>#3454</code></a> · Classic web searches started in the same second stay isolated<br>
+  <a href="https://github.com/soxoj/maigret/pull/3451"><code>#3451</code></a> · AI analysis is preserved across SSE event boundaries<br>
+  <a href="https://github.com/soxoj/maigret/pull/3448"><code>#3448</code></a> · Cookie files are forwarded to TLS-impersonated profile checks<br>
+  <a href="https://github.com/soxoj/maigret/pull/3447"><code>#3447</code></a> · Confirmed profiles are preserved when optional enrichment times out<br>
+  <a href="https://github.com/soxoj/maigret/pull/3446"><code>#3446</code></a> · Live scans stay controllable after a stream disconnects<br>
+  <sub>+ 40 more</sub><br>
 <sub>Python · OSINT · false-positive site checks · reports</sub>
     </td>
     <td width="50%" valign="top">
