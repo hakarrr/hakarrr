@@ -11,27 +11,7 @@
 
 I contribute bug fixes to other people's security, OSINT and developer tooling. Most of the work is Python, Go and TypeScript.
 
-> [!TIP]
->
-> <sub>Last played:</sub><br>
-> <a href="https://music.apple.com/gb/album/the-nights-single/1444287107"><img src="https://github.com/hakarrr/hakarrr/blob/main/assets/music-card.svg?raw=true" height="143" alt="Last played: The Nights by Avicii"></a>&nbsp;&nbsp;<img src="https://github.com/hakarrr/hakarrr/blob/main/assets/stay-rare.jpg?raw=true" height="143" alt="Stay rare. Most are copies.">
-
-### Achievements
-
-<a href="https://github.com/hakarrr?tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-silver-0643f87ac9fd.png" width="84" alt="Pull Shark"></a> <a href="https://github.com/hakarrr?tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="84" alt="YOLO"></a> <a href="https://github.com/hakarrr?tab=achievements"><img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="84" alt="Quickdraw"></a> <a href="https://github.com/hakarrr?tab=achievements"><img src="https://github.githubassets.com/assets/pair-extraordinaire-silver-a0b2b472348c.png" width="84" alt="Pair Extraordinaire"></a>
-
-### PR Speedrun
-
-<!-- live:speedrun -->
-<p>
-  <strong>194</strong> merged PRs in <strong>39 days</strong>&nbsp;&nbsp;·&nbsp;&nbsp;<strong>5.0</strong> per day&nbsp;&nbsp;·&nbsp;&nbsp;<strong>34.8</strong> per week<br>
-  <sub>October 25 to December 2, 2026, from the first merge to today. Merged PRs only, counted from GitHub.</sub>
-</p>
-<!-- /live:speedrun -->
-
-<details open>
-<summary><strong>Selected upstream work</strong></summary>
-<br>
+### Selected upstream work
 
 <!-- live:summary -->
 <p>
@@ -125,7 +105,28 @@ I contribute bug fixes to other people's security, OSINT and developer tooling. 
     </td>
   </tr>
 </table>
-</details>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+<strong>Achievements</strong><br>
+<a href="https://github.com/hakarrr?tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-silver-0643f87ac9fd.png" width="64" alt="Pull Shark"></a> <a href="https://github.com/hakarrr?tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="64" alt="YOLO"></a> <a href="https://github.com/hakarrr?tab=achievements"><img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="64" alt="Quickdraw"></a> <a href="https://github.com/hakarrr?tab=achievements"><img src="https://github.githubassets.com/assets/pair-extraordinaire-silver-a0b2b472348c.png" width="64" alt="Pair Extraordinaire"></a>
+<br>
+<strong>PR Speedrun</strong>
+<!-- live:speedrun -->
+<p>
+  <strong>194</strong> merged PRs in <strong>39 days</strong>&nbsp;&nbsp;·&nbsp;&nbsp;<strong>5.0</strong> per day&nbsp;&nbsp;·&nbsp;&nbsp;<strong>34.8</strong> per week<br>
+  <sub>October 25 to December 2, 2026, from the first merge to today. Merged PRs only, counted from GitHub.</sub>
+</p>
+<!-- /live:speedrun -->
+    </td>
+    <td width="50%" valign="top">
+<sub>Last played:</sub><br>
+<a href="https://music.apple.com/gb/album/the-nights-single/1444287107"><img src="https://github.com/hakarrr/hakarrr/blob/main/assets/music-card.svg?raw=true" height="120" alt="Last played: The Nights by Avicii"></a>&nbsp;&nbsp;<img src="https://github.com/hakarrr/hakarrr/blob/main/assets/stay-rare.jpg?raw=true" height="120" alt="Stay rare. Most are copies.">
+    </td>
+  </tr>
+</table>
+
 
 
 ### Find me
