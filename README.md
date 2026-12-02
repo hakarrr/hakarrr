@@ -1,5 +1,3 @@
-### hakarrr
-
 <!-- live:summary -->
 <h2><strong>194</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>57</strong> repositories&nbsp;&nbsp;·&nbsp;&nbsp;<strong>53</strong> Maigret&nbsp;&nbsp;·&nbsp;&nbsp;<strong>40</strong> ProjectDiscovery</h2>
 <!-- /live:summary -->
@@ -14,13 +12,7 @@
   <a href="https://github.com/soxoj/maigret/pull/3584"><code>#3584</code></a> · A failed web search shows as failed, and each username is searched once<br>
   <a href="https://github.com/soxoj/maigret/pull/3586"><code>#3586</code></a> · Usernames are detected in links for sites with a prefix-style regexCheck<br>
   <a href="https://github.com/soxoj/maigret/pull/3566"><code>#3566</code></a> · An unknown response charset falls back to UTF-8<br>
-  <a href="https://github.com/soxoj/maigret/pull/3530"><code>#3530</code></a> · Query and fragment are kept out of a username detected from a profile link<br>
   <a href="https://github.com/soxoj/maigret/pull/3582"><code>#3582</code></a> · Country is detected from country_code and locale values in the report<br>
-  <a href="https://github.com/soxoj/maigret/pull/3454"><code>#3454</code></a> · Classic web searches started in the same second stay isolated<br>
-  <a href="https://github.com/soxoj/maigret/pull/3451"><code>#3451</code></a> · AI analysis is preserved across SSE event boundaries<br>
-  <a href="https://github.com/soxoj/maigret/pull/3448"><code>#3448</code></a> · Cookie files are forwarded to TLS-impersonated profile checks<br>
-  <a href="https://github.com/soxoj/maigret/pull/3447"><code>#3447</code></a> · Confirmed profiles are preserved when optional enrichment times out<br>
-  <a href="https://github.com/soxoj/maigret/pull/3446"><code>#3446</code></a> · Live scans stay controllable after a stream disconnects<br>
   <sub>+ 40 more</sub><br>
 <sub>Python · OSINT · false-positive site checks · reports</sub>
     </td>
@@ -30,14 +22,12 @@
   <a href="https://github.com/projectdiscovery/nuclei/pull/8093"><code>#8093</code></a> · Cached template verification verdicts are no longer trusted<br>
   <a href="https://github.com/projectdiscovery/nuclei/pull/8396"><code>#8396</code></a> · Splunk events sent with Content-Length, query values escaped<br>
   <sub>+ 19 more</sub><br>
-  <a href="https://github.com/projectdiscovery/httpx"><strong>httpx</strong></a> · 6 · &#11088; 10.7k · <a href="https://github.com/projectdiscovery/httpx/pull/2802"><code>#2802</code></a> · <a href="https://github.com/projectdiscovery/httpx/pull/2791"><code>#2791</code></a> · <a href="https://github.com/projectdiscovery/httpx/pull/2789"><code>#2789</code></a> · <a href="https://github.com/projectdiscovery/httpx/pull/2787"><code>#2787</code></a> · <a href="https://github.com/projectdiscovery/httpx/pull/2785"><code>#2785</code></a> · <a href="https://github.com/projectdiscovery/httpx/pull/2783"><code>#2783</code></a><br>
-  <a href="https://github.com/projectdiscovery/proxify"><strong>proxify</strong></a> · 4 · &#11088; 3.1k · <a href="https://github.com/projectdiscovery/proxify/pull/833"><code>#833</code></a> · <a href="https://github.com/projectdiscovery/proxify/pull/832"><code>#832</code></a> · <a href="https://github.com/projectdiscovery/proxify/pull/803"><code>#803</code></a> · <a href="https://github.com/projectdiscovery/proxify/pull/802"><code>#802</code></a><br>
+  <a href="https://github.com/projectdiscovery/httpx"><strong>httpx</strong></a> · 6 · &#11088; 10.7k · <a href="https://github.com/projectdiscovery/httpx/pull/2802"><code>#2802</code></a> · <a href="https://github.com/projectdiscovery/httpx/pull/2791"><code>#2791</code></a> · <a href="https://github.com/projectdiscovery/httpx/pull/2789"><code>#2789</code></a><br>
+  <a href="https://github.com/projectdiscovery/proxify"><strong>proxify</strong></a> · 4 · &#11088; 3.1k · <a href="https://github.com/projectdiscovery/proxify/pull/833"><code>#833</code></a> · <a href="https://github.com/projectdiscovery/proxify/pull/832"><code>#832</code></a> · <a href="https://github.com/projectdiscovery/proxify/pull/803"><code>#803</code></a><br>
   <a href="https://github.com/projectdiscovery/alterx"><strong>alterx</strong></a> · 2 · &#11088; 1k · <a href="https://github.com/projectdiscovery/alterx/pull/342"><code>#342</code></a> · <a href="https://github.com/projectdiscovery/alterx/pull/341"><code>#341</code></a><br>
   <a href="https://github.com/projectdiscovery/cdncheck"><strong>cdncheck</strong></a> · 2 · &#11088; 1k · <a href="https://github.com/projectdiscovery/cdncheck/pull/565"><code>#565</code></a> · <a href="https://github.com/projectdiscovery/cdncheck/pull/562"><code>#562</code></a><br>
   <a href="https://github.com/projectdiscovery/mapcidr"><strong>mapcidr</strong></a> · 2 · &#11088; 1.2k · <a href="https://github.com/projectdiscovery/mapcidr/pull/928"><code>#928</code></a> · <a href="https://github.com/projectdiscovery/mapcidr/pull/925"><code>#925</code></a><br>
-  <a href="https://github.com/projectdiscovery/katana"><strong>katana</strong></a> · 1 · &#11088; 17.9k · <a href="https://github.com/projectdiscovery/katana/pull/2047"><code>#2047</code></a><br>
-  <a href="https://github.com/projectdiscovery/rawhttp"><strong>rawhttp</strong></a> · 1 · &#11088; 167 · <a href="https://github.com/projectdiscovery/rawhttp/pull/572"><code>#572</code></a><br>
-  <a href="https://github.com/projectdiscovery/urlfinder"><strong>urlfinder</strong></a> · 1 · &#11088; 927 · <a href="https://github.com/projectdiscovery/urlfinder/pull/188"><code>#188</code></a><br>
+  <a href="https://github.com/projectdiscovery/katana"><strong>katana</strong></a> · 1 · &#11088; 17.9k · <a href="https://github.com/projectdiscovery/rawhttp"><strong>rawhttp</strong></a> · 1 · &#11088; 167 · <a href="https://github.com/projectdiscovery/urlfinder"><strong>urlfinder</strong></a> · 1 · &#11088; 927<br>
 <sub>Go · scanner · HTTP probing · proxy · crawler · subnet math</sub>
     </td>
   </tr>
