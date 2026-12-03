@@ -1,17 +1,17 @@
 <!-- live:summary -->
 <p>
-  <strong>382</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>83</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 3, 2026</sub>
+  <strong>384</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>83</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 3, 2026</sub>
 </p>
 <!-- /live:summary -->
 
 <table>
   <tr>
     <td width="50%" valign="top">
-<a href="https://github.com/projectdiscovery"><img src="https://github.com/projectdiscovery.png?size=160" width="56" height="56" align="absmiddle" alt="ProjectDiscovery logo"></a> <a href="https://github.com/projectdiscovery"><strong>ProjectDiscovery</strong></a> · 167 merged PRs · <a href="https://github.com/projectdiscovery/nuclei/stargazers"><img src="https://img.shields.io/github/stars/projectdiscovery/nuclei?style=flat&label=nuclei%20stars&color=ffb700" alt="projectdiscovery/nuclei stars"></a><br>
-  <a href="https://github.com/projectdiscovery/nuclei"><strong>Nuclei</strong></a> · 29 · &#11088; 33.5k<br>
+<a href="https://github.com/projectdiscovery"><img src="https://github.com/projectdiscovery.png?size=160" width="56" height="56" align="absmiddle" alt="ProjectDiscovery logo"></a> <a href="https://github.com/projectdiscovery"><strong>ProjectDiscovery</strong></a> · 169 merged PRs · <a href="https://github.com/projectdiscovery/nuclei/stargazers"><img src="https://img.shields.io/github/stars/projectdiscovery/nuclei?style=flat&label=nuclei%20stars&color=ffb700" alt="projectdiscovery/nuclei stars"></a><br>
+  <a href="https://github.com/projectdiscovery/nuclei"><strong>Nuclei</strong></a> · 31 · &#11088; 33.5k<br>
   <a href="https://github.com/projectdiscovery/nuclei/pull/8093"><code>#8093</code></a> · Cached template verification verdicts are no longer trusted<br>
   <a href="https://github.com/projectdiscovery/nuclei/pull/8396"><code>#8396</code></a> · Splunk events sent with Content-Length, query values escaped<br>
-  <sub>+ 27 more</sub><br>
+  <sub>+ 29 more</sub><br>
   <a href="https://github.com/projectdiscovery/httpx"><strong>httpx</strong></a> · 13 · &#11088; 10.7k · <a href="https://github.com/projectdiscovery/httpx/pull/2802"><code>#2802</code></a> · <a href="https://github.com/projectdiscovery/httpx/pull/2791"><code>#2791</code></a> · <a href="https://github.com/projectdiscovery/httpx/pull/2789"><code>#2789</code></a><br>
   <a href="https://github.com/projectdiscovery/proxify"><strong>proxify</strong></a> · 10 · &#11088; 3.1k · <a href="https://github.com/projectdiscovery/proxify/pull/833"><code>#833</code></a> · <a href="https://github.com/projectdiscovery/proxify/pull/832"><code>#832</code></a> · <a href="https://github.com/projectdiscovery/proxify/pull/803"><code>#803</code></a><br>
   <a href="https://github.com/projectdiscovery/alterx"><strong>alterx</strong></a> · 2 · &#11088; 1k · <a href="https://github.com/projectdiscovery/alterx/pull/342"><code>#342</code></a> · <a href="https://github.com/projectdiscovery/alterx/pull/341"><code>#341</code></a><br>
@@ -92,7 +92,7 @@
 <strong>PR Speedrun</strong>
 <!-- live:speedrun -->
 <p>
-  <strong>382</strong> merged PRs in <strong>40 days</strong>&nbsp;&nbsp;·&nbsp;&nbsp;<strong>9.6</strong> per day&nbsp;&nbsp;·&nbsp;&nbsp;<strong>66.9</strong> per week<br>
+  <strong>384</strong> merged PRs in <strong>40 days</strong>&nbsp;&nbsp;·&nbsp;&nbsp;<strong>9.6</strong> per day&nbsp;&nbsp;·&nbsp;&nbsp;<strong>67.2</strong> per week<br>
   <sub>October 25 to December 3, 2026, from the first merge to today. Merged PRs only, counted from GitHub.</sub>
 </p>
 <!-- /live:speedrun -->
