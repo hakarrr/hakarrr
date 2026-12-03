@@ -1,13 +1,13 @@
 <!-- live:summary -->
 <p>
-  <strong>384</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>83</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 3, 2026</sub>
+  <strong>385</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>83</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 3, 2026</sub>
 </p>
 <!-- /live:summary -->
 
 <table>
   <tr>
     <td width="50%" valign="top">
-<a href="https://github.com/projectdiscovery"><img src="https://github.com/projectdiscovery.png?size=160" width="56" height="56" align="absmiddle" alt="ProjectDiscovery logo"></a> <a href="https://github.com/projectdiscovery"><strong>ProjectDiscovery</strong></a> · 169 merged PRs · <a href="https://github.com/projectdiscovery/nuclei/stargazers"><img src="https://img.shields.io/github/stars/projectdiscovery/nuclei?style=flat&label=nuclei%20stars&color=ffb700" alt="projectdiscovery/nuclei stars"></a><br>
+<a href="https://github.com/projectdiscovery"><img src="https://github.com/projectdiscovery.png?size=160" width="56" height="56" align="absmiddle" alt="ProjectDiscovery logo"></a> <a href="https://github.com/projectdiscovery"><strong>ProjectDiscovery</strong></a> · 170 merged PRs · <a href="https://github.com/projectdiscovery/nuclei/stargazers"><img src="https://img.shields.io/github/stars/projectdiscovery/nuclei?style=flat&label=nuclei%20stars&color=ffb700" alt="projectdiscovery/nuclei stars"></a><br>
   <a href="https://github.com/projectdiscovery/nuclei"><strong>Nuclei</strong></a> · 31 · &#11088; 33.5k<br>
   <a href="https://github.com/projectdiscovery/nuclei/pull/8093"><code>#8093</code></a> · Cached template verification verdicts are no longer trusted<br>
   <a href="https://github.com/projectdiscovery/nuclei/pull/8396"><code>#8396</code></a> · Splunk events sent with Content-Length, query values escaped<br>
@@ -92,7 +92,7 @@
 <strong>PR Speedrun</strong>
 <!-- live:speedrun -->
 <p>
-  <strong>384</strong> merged PRs in <strong>40 days</strong>&nbsp;&nbsp;·&nbsp;&nbsp;<strong>9.6</strong> per day&nbsp;&nbsp;·&nbsp;&nbsp;<strong>67.2</strong> per week<br>
+  <strong>385</strong> merged PRs in <strong>40 days</strong>&nbsp;&nbsp;·&nbsp;&nbsp;<strong>9.6</strong> per day&nbsp;&nbsp;·&nbsp;&nbsp;<strong>67.4</strong> per week<br>
   <sub>October 25 to December 3, 2026, from the first merge to today. Merged PRs only, counted from GitHub.</sub>
 </p>
 <!-- /live:speedrun -->
@@ -116,3 +116,4 @@
 <code>7C0D 3AE3 93C0 273A EA33 E07A 7A7B F7DB 6054 CB2E</code>
 
 </details>
+
