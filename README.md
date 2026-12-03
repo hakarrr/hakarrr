@@ -1,6 +1,6 @@
 <!-- live:summary -->
 <p>
-  <strong>387</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>83</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 3, 2026</sub>
+  <strong>390</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>83</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 3, 2026</sub>
 </p>
 <!-- /live:summary -->
 
@@ -42,7 +42,7 @@
 <sub>C · reverse engineering · binary formats</sub>
     </td>
     <td width="50%" valign="top">
-<a href="https://github.com/career-ops-hq/career-ops"><img src="https://github.com/career-ops-hq.png?size=160" width="56" height="56" align="absmiddle" alt="career-ops logo"></a> <a href="https://github.com/career-ops-hq/career-ops"><strong>career-ops</strong></a> · 27 merged PRs · <a href="https://github.com/career-ops-hq/career-ops/stargazers"><img src="https://img.shields.io/github/stars/career-ops-hq/career-ops?style=flat&label=stars&color=ffb700" alt="career-ops-hq/career-ops stars"></a><br>
+<a href="https://github.com/career-ops-hq/career-ops"><img src="https://github.com/career-ops-hq.png?size=160" width="56" height="56" align="absmiddle" alt="career-ops logo"></a> <a href="https://github.com/career-ops-hq/career-ops"><strong>career-ops</strong></a> · 30 merged PRs · <a href="https://github.com/career-ops-hq/career-ops/stargazers"><img src="https://img.shields.io/github/stars/career-ops-hq/career-ops?style=flat&label=stars&color=ffb700" alt="career-ops-hq/career-ops stars"></a><br>
   <a href="https://github.com/career-ops-hq/career-ops/pull/7251"><code>#7251</code></a> · Local plugins and the lock are preserved across updates<br>
   <a href="https://github.com/career-ops-hq/career-ops/pull/7250"><code>#7250</code></a> · Update validates the target manifest&#x27;s user paths<br>
   <a href="https://github.com/career-ops-hq/career-ops/pull/7247"><code>#7247</code></a> · Interactive update steps run in the updater&#x27;s target checkout<br>
@@ -92,7 +92,7 @@
 <strong>PR Speedrun</strong>
 <!-- live:speedrun -->
 <p>
-  <strong>387</strong> merged PRs in <strong>40 days</strong>&nbsp;&nbsp;·&nbsp;&nbsp;<strong>9.7</strong> per day&nbsp;&nbsp;·&nbsp;&nbsp;<strong>67.7</strong> per week<br>
+  <strong>390</strong> merged PRs in <strong>40 days</strong>&nbsp;&nbsp;·&nbsp;&nbsp;<strong>9.8</strong> per day&nbsp;&nbsp;·&nbsp;&nbsp;<strong>68.2</strong> per week<br>
   <sub>October 25 to December 3, 2026, from the first merge to today. Merged PRs only, counted from GitHub.</sub>
 </p>
 <!-- /live:speedrun -->
@@ -117,5 +117,6 @@
 <code>7C0D 3AE3 93C0 273A EA33 E07A 7A7B F7DB 6054 CB2E</code>
 
 </details>
+
 
 
