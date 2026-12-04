@@ -48,7 +48,6 @@ def main():
     total = len(prs)
     first = min(t for _, t in prs).astimezone(IST)
     days = (now.date() - first.date()).days + 1
-    per_day = total / days
     counts = {}
     for repo, _ in prs:
         counts[repo.lower()] = counts.get(repo.lower(), 0) + 1
@@ -71,10 +70,9 @@ def main():
     date_to = "%s, %d" % (day(now), now.year)
 
     speed = (
-        "<p>\n  <strong>%d</strong> merged PRs in <strong>%d days</strong>&nbsp;&nbsp;·&nbsp;&nbsp;"
-        "<strong>%.1f</strong> per day&nbsp;&nbsp;·&nbsp;&nbsp;<strong>%.1f</strong> per week<br>\n"
+        "<p>\n  <strong>%d</strong> merged PRs<br>\n"
         "  <sub>%s to %s, from the first merge to today. Merged PRs only, counted from GitHub.</sub>\n</p>"
-        % (total, days, per_day, per_day * 7, day(first), date_to))
+        % (total, day(first), date_to))
     summary = (
         "<p>\n  <strong>%d</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>%d</strong> upstream repositories%s"
         "&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of %s</sub>\n</p>" % (total, len(counts), top_txt, date_to))
