@@ -1,6 +1,6 @@
 <!-- live:summary -->
 <p>
-  <strong>445</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>83</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 5, 2026</sub>
+  <strong>442</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>83</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 5, 2026</sub>
 </p>
 <!-- /live:summary -->
 
@@ -35,18 +35,18 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-<a href="https://github.com/radareorg/radare2"><img src="https://github.com/radareorg.png?size=160" width="56" height="56" align="absmiddle" alt="radare2 logo"></a> <a href="https://github.com/radareorg/radare2"><strong>radare2</strong></a> · 51 merged PRs · <a href="https://github.com/radareorg/radare2/stargazers"><img src="https://img.shields.io/github/stars/radareorg/radare2?style=flat&label=stars&color=ffb700" alt="radareorg/radare2 stars"></a><br>
-  <a href="https://github.com/radareorg/radare2/pull/27419"><code>#27419</code></a> · Lists a relocatable&#x27;s NOBITS symbols that have no file offset<br>
-  <a href="https://github.com/radareorg/radare2/pull/27420"><code>#27420</code></a> · Lists the defined symbols of a Mach-O relocatable<br>
-  <a href="https://github.com/radareorg/radare2/pull/27405"><code>#27405</code></a> · Fixes a 152-byte leak when a static plugin is rejected<br>
-<sub>C · reverse engineering · binary formats</sub>
-    </td>
-    <td width="50%" valign="top">
 <a href="https://github.com/career-ops-hq/career-ops"><img src="https://github.com/career-ops-hq.png?size=160" width="56" height="56" align="absmiddle" alt="career-ops logo"></a> <a href="https://github.com/career-ops-hq/career-ops"><strong>career-ops</strong></a> · 50 merged PRs · <a href="https://github.com/career-ops-hq/career-ops/stargazers"><img src="https://img.shields.io/github/stars/career-ops-hq/career-ops?style=flat&label=stars&color=ffb700" alt="career-ops-hq/career-ops stars"></a><br>
   <a href="https://github.com/career-ops-hq/career-ops/pull/7251"><code>#7251</code></a> · Local plugins and the lock are preserved across updates<br>
   <a href="https://github.com/career-ops-hq/career-ops/pull/7250"><code>#7250</code></a> · Update validates the target manifest&#x27;s user paths<br>
   <a href="https://github.com/career-ops-hq/career-ops/pull/7247"><code>#7247</code></a> · Interactive update steps run in the updater&#x27;s target checkout<br>
 <sub>Node · CLI · job-search tooling · updater</sub>
+    </td>
+    <td width="50%" valign="top">
+<a href="https://github.com/radareorg/radare2"><img src="https://github.com/radareorg.png?size=160" width="56" height="56" align="absmiddle" alt="radare2 logo"></a> <a href="https://github.com/radareorg/radare2"><strong>radare2</strong></a> · 48 merged PRs · <a href="https://github.com/radareorg/radare2/stargazers"><img src="https://img.shields.io/github/stars/radareorg/radare2?style=flat&label=stars&color=ffb700" alt="radareorg/radare2 stars"></a><br>
+  <a href="https://github.com/radareorg/radare2/pull/27419"><code>#27419</code></a> · Lists a relocatable&#x27;s NOBITS symbols that have no file offset<br>
+  <a href="https://github.com/radareorg/radare2/pull/27420"><code>#27420</code></a> · Lists the defined symbols of a Mach-O relocatable<br>
+  <a href="https://github.com/radareorg/radare2/pull/27405"><code>#27405</code></a> · Fixes a 152-byte leak when a static plugin is rejected<br>
+<sub>C · reverse engineering · binary formats</sub>
     </td>
   </tr>
   <tr>
@@ -92,7 +92,7 @@
 <strong>PR Speedrun</strong>
 <!-- live:speedrun -->
 <p>
-  <strong>445</strong> merged PRs<br>
+  <strong>442</strong> merged PRs<br>
   <sub>October 25 to December 5, 2026, from the first merge to today. Merged PRs only, counted from GitHub.</sub>
 </p>
 <!-- /live:speedrun -->
