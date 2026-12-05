@@ -1,6 +1,6 @@
 <!-- live:summary -->
 <p>
-  <strong>432</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>83</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 5, 2026</sub>
+  <strong>445</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>83</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 5, 2026</sub>
 </p>
 <!-- /live:summary -->
 
