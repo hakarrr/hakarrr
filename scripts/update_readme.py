@@ -6,7 +6,8 @@ from datetime import datetime, timedelta, timezone
 
 USER = "hakarrr"
 README = "README.md"
-EXTRA = {"radareorg/radare2": ["radareorg/radare2-testbins"]}
+EXTRA = {}
+EXCLUDE = {"radareorg/radare2-testbins"}
 IST = timezone(timedelta(hours=5, minutes=30))
 
 
@@ -31,6 +32,8 @@ def merged_prs():
     for it in items:
         repo = it["repository_url"].split("/repos/")[1]
         if repo.split("/")[0].lower() == USER:
+            continue
+        if repo.lower() in EXCLUDE:
             continue
         merged_at = (it.get("pull_request") or {}).get("merged_at")
         if merged_at:
@@ -88,3 +91,4 @@ def main():
 
 
 main()
+
