@@ -1,6 +1,6 @@
 <!-- live:summary -->
 <p>
-  <strong>442</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>83</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 5, 2026</sub>
+  <strong>441</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>82</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 5, 2026</sub>
 </p>
 <!-- /live:summary -->
 
@@ -92,7 +92,7 @@
 <strong>PR Speedrun</strong>
 <!-- live:speedrun -->
 <p>
-  <strong>442</strong> merged PRs<br>
+  <strong>441</strong> merged PRs<br>
   <sub>October 25 to December 5, 2026, from the first merge to today. Merged PRs only, counted from GitHub.</sub>
 </p>
 <!-- /live:speedrun -->
