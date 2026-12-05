@@ -21,7 +21,7 @@
 <sub>Go · scanner · HTTP probing · proxy · crawler · subnet math</sub>
     </td>
     <td width="50%" valign="top">
-<a href="https://github.com/soxoj/maigret"><img src="https://github.com/soxoj.png?size=160" width="56" height="56" align="absmiddle" alt="Maigret logo"></a> <a href="https://github.com/soxoj/maigret"><strong>Maigret</strong></a> · 68 merged PRs · <a href="https://github.com/soxoj/maigret/stargazers"><img src="https://img.shields.io/github/stars/soxoj/maigret?style=flat&label=stars&color=ffb700" alt="soxoj/maigret stars"></a><br>
+<a href="https://github.com/soxoj/maigret"><img src="https://github.com/soxoj.png?size=160" width="56" height="56" align="absmiddle" alt="Maigret logo"></a> <a href="https://github.com/soxoj/maigret"><strong>Maigret</strong></a> · 72 merged PRs · <a href="https://github.com/soxoj/maigret/stargazers"><img src="https://img.shields.io/github/stars/soxoj/maigret?style=flat&label=stars&color=ffb700" alt="soxoj/maigret stars"></a><br>
   <a href="https://github.com/soxoj/maigret/pull/3556"><code>#3556</code></a> · Web UI POST routes now require a CSRF token<br>
   <a href="https://github.com/soxoj/maigret/pull/3531"><code>#3531</code></a> · Untrusted values are escaped in the Markdown report<br>
   <a href="https://github.com/soxoj/maigret/pull/3585"><code>#3585</code></a> · A malformed links field no longer loses a found account<br>
@@ -29,13 +29,13 @@
   <a href="https://github.com/soxoj/maigret/pull/3586"><code>#3586</code></a> · Usernames are detected in links for sites with a prefix-style regexCheck<br>
   <a href="https://github.com/soxoj/maigret/pull/3566"><code>#3566</code></a> · An unknown response charset falls back to UTF-8<br>
   <a href="https://github.com/soxoj/maigret/pull/3582"><code>#3582</code></a> · Country is detected from country_code and locale values in the report<br>
-  <sub>+ 61 more</sub><br>
+  <sub>+ 65 more</sub><br>
 <sub>Python · OSINT · false-positive site checks · reports</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-<a href="https://github.com/radareorg/radare2"><img src="https://github.com/radareorg.png?size=160" width="56" height="56" align="absmiddle" alt="radare2 logo"></a> <a href="https://github.com/radareorg/radare2"><strong>radare2</strong></a> · 44 merged PRs · <a href="https://github.com/radareorg/radare2/stargazers"><img src="https://img.shields.io/github/stars/radareorg/radare2?style=flat&label=stars&color=ffb700" alt="radareorg/radare2 stars"></a><br>
+<a href="https://github.com/radareorg/radare2"><img src="https://github.com/radareorg.png?size=160" width="56" height="56" align="absmiddle" alt="radare2 logo"></a> <a href="https://github.com/radareorg/radare2"><strong>radare2</strong></a> · 45 merged PRs · <a href="https://github.com/radareorg/radare2/stargazers"><img src="https://img.shields.io/github/stars/radareorg/radare2?style=flat&label=stars&color=ffb700" alt="radareorg/radare2 stars"></a><br>
   <a href="https://github.com/radareorg/radare2/pull/27419"><code>#27419</code></a> · Lists a relocatable&#x27;s NOBITS symbols that have no file offset<br>
   <a href="https://github.com/radareorg/radare2/pull/27420"><code>#27420</code></a> · Lists the defined symbols of a Mach-O relocatable<br>
   <a href="https://github.com/radareorg/radare2/pull/27405"><code>#27405</code></a> · Fixes a 152-byte leak when a static plugin is rejected<br>
@@ -117,6 +117,7 @@
 <code>7C0D 3AE3 93C0 273A EA33 E07A 7A7B F7DB 6054 CB2E</code>
 
 </details>
+
 
 
 
