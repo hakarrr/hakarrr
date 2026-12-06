@@ -68,13 +68,14 @@ def main():
     text = re.sub(r'(<a href="https://github\.com/([^/"]+/[^/"]+)"><strong>[^<]*</strong></a> · )\d+( · &#11088;)',
                   repo_row, text)
 
-    # headers: org (no slash) = sum of every repo under it; repo = that repo
+    # headers: repo header = that repo; org header = sum of the repo rows shown in its card
     def header(m):
         key = m.group(2).lower()
         if "/" in key:
             n = counts.get(key, 0)
         else:
-            n = sum(v for r, v in counts.items() if r.startswith(key + "/"))
+            cell = text[m.end():text.index("</td>", m.end())]
+            n = sum(int(x) for x in re.findall(r'</strong></a> · (\d+) · &#11088;', cell))
         return "%s%d%s" % (m.group(1), n, m.group(3))
     text = re.sub(r'(<a href="https://github\.com/([^"]+)"><strong>[^<]*</strong></a> · )\d+( merged PRs)', header, text)
 
@@ -86,17 +87,6 @@ def main():
         return "<sub>+ %d more</sub>" % (int(last.group(1)) - shown)
     text_so_far = text
     text = re.sub(r'<sub>\+ \d+ more</sub>', more, text)
-
-    # other ProjectDiscovery repos, so the header total is the sum of what is listed
-    listed = set(re.findall(r'<a href="https://github\.com/(projectdiscovery/[^"/]+)"><strong>', text.split("<!-- live:pd-others -->")[0]))
-    others = sorted([r for r in counts if r.startswith("projectdiscovery/") and r not in listed],
-                    key=lambda r: (-counts[r], r))
-    line = " · ".join('<a href="https://github.com/%s"><strong>%s</strong></a> %d' % (r, r.split("/")[1], counts[r]) for r in others)
-    body = "<sub>Also merged in %d more repos: </sub>%s<br>" % (len(others), line)
-    text, k = re.subn(r"(<!-- live:pd-others -->\n).*?(\n<!-- /live:pd-others -->)",
-                      lambda m: m.group(1) + body + m.group(2), text, flags=re.S)
-    if k != 1:
-        raise SystemExit("marker missing: pd-others")
 
     top = []
     top_txt = "".join("&nbsp;&nbsp;·&nbsp;&nbsp;<strong>%d</strong> in %s" % (counts[r], names[r]) for r in top)
