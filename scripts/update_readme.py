@@ -68,14 +68,13 @@ def main():
     text = re.sub(r'(<a href="https://github\.com/([^/"]+/[^/"]+)"><strong>[^<]*</strong></a> · )\d+( · &#11088;)',
                   repo_row, text)
 
-    # headers: repo header = that repo; org header = sum of the repo rows shown in its card
+    # headers: repo header = that repo; org header = real total across every repo in that org
     def header(m):
         key = m.group(2).lower()
         if "/" in key:
             n = counts.get(key, 0)
         else:
-            cell = text[m.end():text.index("</td>", m.end())]
-            n = sum(int(x) for x in re.findall(r'</strong></a> · (\d+) · &#11088;', cell))
+            n = sum(c for r, c in counts.items() if r.startswith(key + "/"))
         return "%s%d%s" % (m.group(1), n, m.group(3))
     text = re.sub(r'(<a href="https://github\.com/([^"]+)"><strong>[^<]*</strong></a> · )\d+( merged PRs)', header, text)
 

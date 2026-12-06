@@ -7,7 +7,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-<a href="https://github.com/projectdiscovery"><img src="https://github.com/projectdiscovery.png?size=160" width="56" height="56" align="absmiddle" alt="ProjectDiscovery logo"></a> <a href="https://github.com/projectdiscovery"><strong>ProjectDiscovery</strong></a> · 82 merged PRs · <img src="https://img.shields.io/badge/stars%20across%20contributed%20repos-116.2k-ffb700?style=flat" alt="combined stars across the ProjectDiscovery repos contributed to"><br>
+<a href="https://github.com/projectdiscovery"><img src="https://github.com/projectdiscovery.png?size=160" width="56" height="56" align="absmiddle" alt="ProjectDiscovery logo"></a> <a href="https://github.com/projectdiscovery"><strong>ProjectDiscovery</strong></a> · 182 merged PRs · <img src="https://img.shields.io/badge/stars%20across%20contributed%20repos-116.2k-ffb700?style=flat" alt="combined stars across the ProjectDiscovery repos contributed to"><br>
   <a href="https://github.com/projectdiscovery/nuclei"><strong>Nuclei</strong></a> · 31 · &#11088; 33.5k<br>
   <a href="https://github.com/projectdiscovery/nuclei/pull/8093"><code>#8093</code></a> · Cached template verification verdicts are no longer trusted<br>
   <a href="https://github.com/projectdiscovery/nuclei/pull/8370"><code>#8370</code></a> · File, stream and OpenAPI reads are bounded<br>
