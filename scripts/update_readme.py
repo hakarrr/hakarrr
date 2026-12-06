@@ -57,18 +57,48 @@ def main():
 
     text = open(README, encoding="utf-8").read()
     names = {}
+    for repo in counts:
+        names[repo] = repo.split("/")[1]
+    names["projectdiscovery"] = "ProjectDiscovery"
 
-    def row(m):
-        repo = m.group(2).lower()
-        names[repo] = re.sub(r"^ProjectDiscovery · ", "", m.group(3))
-        n = counts.get(repo, 0) + sum(counts.get(x, 0) for x in EXTRA.get(repo, []))
-        return "%s%d%s" % (m.group(1), n, m.group(4))
+    # per-repo rows: <a href=".../ORG/REPO"><strong>NAME</strong></a> · N ·
+    def repo_row(m):
+        n = counts.get(m.group(2).lower(), 0)
+        return "%s%d%s" % (m.group(1), n, m.group(3))
+    text = re.sub(r'(<a href="https://github\.com/([^/"]+/[^/"]+)"><strong>[^<]*</strong></a> · )\d+( · &#11088;)',
+                  repo_row, text)
 
-    text = re.sub(
-        r'(<a href="https://github\.com/([^/"]+/[^/"]+)">.*?</a></td>\s*<td><strong>([^<]*)</strong> · )\d+( merged PRs)',
-        row, text, flags=re.S)
+    # headers: org (no slash) = sum of every repo under it; repo = that repo
+    def header(m):
+        key = m.group(2).lower()
+        if "/" in key:
+            n = counts.get(key, 0)
+        else:
+            n = sum(v for r, v in counts.items() if r.startswith(key + "/"))
+        return "%s%d%s" % (m.group(1), n, m.group(3))
+    text = re.sub(r'(<a href="https://github\.com/([^"]+)"><strong>[^<]*</strong></a> · )\d+( merged PRs)', header, text)
 
-    top = [r for r in sorted(counts, key=lambda r: -counts[r]) if r in names][:2]
+    # "+ N more" = repo count minus the PR links shown for it
+    def more(m):
+        before = text_so_far[:m.start()]
+        last = list(re.finditer(r'· (\d+)(?: merged PRs)? ·', before))[-1]
+        shown = len(re.findall(r'<code>#', before[last.end():]))
+        return "<sub>+ %d more</sub>" % (int(last.group(1)) - shown)
+    text_so_far = text
+    text = re.sub(r'<sub>\+ \d+ more</sub>', more, text)
+
+    # other ProjectDiscovery repos, so the header total is the sum of what is listed
+    listed = set(re.findall(r'<a href="https://github\.com/(projectdiscovery/[^"/]+)"><strong>', text.split("<!-- live:pd-others -->")[0]))
+    others = sorted([r for r in counts if r.startswith("projectdiscovery/") and r not in listed],
+                    key=lambda r: (-counts[r], r))
+    line = " · ".join('<a href="https://github.com/%s"><strong>%s</strong></a> %d' % (r, r.split("/")[1], counts[r]) for r in others)
+    body = "<sub>Also merged in %d more repos: </sub>%s<br>" % (len(others), line)
+    text, k = re.subn(r"(<!-- live:pd-others -->\n).*?(\n<!-- /live:pd-others -->)",
+                      lambda m: m.group(1) + body + m.group(2), text, flags=re.S)
+    if k != 1:
+        raise SystemExit("marker missing: pd-others")
+
+    top = []
     top_txt = "".join("&nbsp;&nbsp;·&nbsp;&nbsp;<strong>%d</strong> in %s" % (counts[r], names[r]) for r in top)
     date_to = "%s, %d" % (day(now), now.year)
 
