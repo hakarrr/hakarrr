@@ -50,22 +50,6 @@
 <sub>C · reverse engineering · binary formats</sub>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-<a href="https://github.com/tsparticles/tsparticles"><img src="https://github.com/tsparticles.png?size=160" width="56" height="56" align="absmiddle" alt="tsParticles logo"></a> <a href="https://github.com/tsparticles/tsparticles"><strong>tsParticles</strong></a> · 13 merged PRs · <a href="https://github.com/tsparticles/tsparticles/stargazers"><img src="https://img.shields.io/github/stars/tsparticles/tsparticles?style=flat&label=stars&color=ffb700" alt="tsparticles/tsparticles stars"></a><br>
-  <a href="https://github.com/tsparticles/tsparticles/pull/6014"><code>#6014</code></a> · Color transitions updater added<br>
-  <a href="https://github.com/tsparticles/tsparticles/pull/5966"><code>#5966</code></a> · Warped links are discovered across canvas boundaries<br>
-  <a href="https://github.com/tsparticles/tsparticles/pull/5964"><code>#5964</code></a> · Start promises settle when their delay is cancelled<br>
-<sub>TypeScript · canvas engine · particles</sub>
-    </td>
-    <td width="50%" valign="top">
-<a href="https://github.com/markedjs/marked"><img src="https://github.com/markedjs.png?size=160" width="56" height="56" align="absmiddle" alt="Marked logo"></a> <a href="https://github.com/markedjs/marked"><strong>Marked</strong></a> · 13 merged PRs · <a href="https://github.com/markedjs/marked/stargazers"><img src="https://img.shields.io/github/stars/markedjs/marked?style=flat&label=stars&color=ffb700" alt="markedjs/marked stars"></a><br>
-  <a href="https://github.com/markedjs/marked/pull/4250"><code>#4250</code></a> · A replayed blockquote list uses its local context<br>
-  <a href="https://github.com/markedjs/marked/pull/4249"><code>#4249</code></a> · Unicode whitespace is preserved in inline link destinations<br>
-  <a href="https://github.com/markedjs/marked/pull/4259"><code>#4259</code></a> · Distinct internal whitespace is kept in reference labels<br>
-<sub>TypeScript · Markdown parser · CommonMark</sub>
-    </td>
-  </tr>
 </table>
 
 <table>
@@ -102,6 +86,7 @@
 <code>7C0D 3AE3 93C0 273A EA33 E07A 7A7B F7DB 6054 CB2E</code>
 
 </details>
+
 
 
 
