@@ -2,7 +2,7 @@
 
 <!-- live:summary -->
 <p>
-  <strong>533</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>86</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 7, 2026</sub>
+  <strong>535</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>86</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 7, 2026</sub>
 </p>
 <!-- /live:summary -->
 
@@ -17,11 +17,27 @@
   <sub>+ 28 more</sub><br>
   <a href="https://github.com/projectdiscovery/katana"><strong>katana</strong></a> · 30 · &#11088; 17.9k<br>
   <a href="https://github.com/projectdiscovery/httpx"><strong>httpx</strong></a> · 15 · &#11088; 10.7k · <a href="https://github.com/projectdiscovery/httpx/pull/2802"><code>#2802</code></a> · <a href="https://github.com/projectdiscovery/httpx/pull/2791"><code>#2791</code></a> · <a href="https://github.com/projectdiscovery/httpx/pull/2789"><code>#2789</code></a><br>
+  <a href="https://github.com/projectdiscovery/cloudlist"><strong>cloudlist</strong></a> · 14 · &#11088; 1.1k · <a href="https://github.com/projectdiscovery/cloudlist/pull/858"><code>#858</code></a> · <a href="https://github.com/projectdiscovery/cloudlist/pull/843"><code>#843</code></a><br>
+  <a href="https://github.com/projectdiscovery/uncover"><strong>uncover</strong></a> · 13 · &#11088; 3.1k · <a href="https://github.com/projectdiscovery/uncover/pull/831"><code>#831</code></a> · <a href="https://github.com/projectdiscovery/uncover/pull/830"><code>#830</code></a><br>
   <a href="https://github.com/projectdiscovery/proxify"><strong>proxify</strong></a> · 10 · &#11088; 3.1k · <a href="https://github.com/projectdiscovery/proxify/pull/803"><code>#803</code></a> · <a href="https://github.com/projectdiscovery/proxify/pull/802"><code>#802</code></a> · <a href="https://github.com/projectdiscovery/proxify/pull/801"><code>#801</code></a><br>
+  <a href="https://github.com/projectdiscovery/utils"><strong>utils</strong></a> · 10 · &#11088; 142 · <a href="https://github.com/projectdiscovery/utils/pull/876"><code>#876</code></a> · <a href="https://github.com/projectdiscovery/utils/pull/877"><code>#877</code></a><br>
+  <a href="https://github.com/projectdiscovery/tlsx"><strong>tlsx</strong></a> · 7 · &#11088; 1.2k · <a href="https://github.com/projectdiscovery/tlsx/pull/1074"><code>#1074</code></a> · <a href="https://github.com/projectdiscovery/tlsx/pull/1068"><code>#1068</code></a><br>
   <a href="https://github.com/projectdiscovery/mapcidr"><strong>mapcidr</strong></a> · 6 · &#11088; 1.2k · <a href="https://github.com/projectdiscovery/mapcidr/pull/933"><code>#933</code></a> · <a href="https://github.com/projectdiscovery/mapcidr/pull/928"><code>#928</code></a><br>
+  <a href="https://github.com/projectdiscovery/notify"><strong>notify</strong></a> · 6 · &#11088; 1.6k · <a href="https://github.com/projectdiscovery/notify/pull/601"><code>#601</code></a> · <a href="https://github.com/projectdiscovery/notify/pull/599"><code>#599</code></a><br>
+  <a href="https://github.com/projectdiscovery/dnsx"><strong>dnsx</strong></a> · 5 · &#11088; 2.9k · <a href="https://github.com/projectdiscovery/dnsx/pull/1115"><code>#1115</code></a> · <a href="https://github.com/projectdiscovery/dnsx/pull/1119"><code>#1119</code></a><br>
+  <a href="https://github.com/projectdiscovery/dsl"><strong>dsl</strong></a> · 5 · &#11088; 127 · <a href="https://github.com/projectdiscovery/dsl/pull/395"><code>#395</code></a> · <a href="https://github.com/projectdiscovery/dsl/pull/394"><code>#394</code></a><br>
+  <a href="https://github.com/projectdiscovery/tldfinder"><strong>tldfinder</strong></a> · 5 · &#11088; 331 · <a href="https://github.com/projectdiscovery/tldfinder/pull/427"><code>#427</code></a> · <a href="https://github.com/projectdiscovery/tldfinder/pull/430"><code>#430</code></a><br>
+  <a href="https://github.com/projectdiscovery/wappalyzergo"><strong>wappalyzergo</strong></a> · 5 · &#11088; 1.1k · <a href="https://github.com/projectdiscovery/wappalyzergo/pull/203"><code>#203</code></a> · <a href="https://github.com/projectdiscovery/wappalyzergo/pull/204"><code>#204</code></a><br>
   <a href="https://github.com/projectdiscovery/cdncheck"><strong>cdncheck</strong></a> · 4 · &#11088; 1k · <a href="https://github.com/projectdiscovery/cdncheck/pull/565"><code>#565</code></a> · <a href="https://github.com/projectdiscovery/cdncheck/pull/562"><code>#562</code></a><br>
   <a href="https://github.com/projectdiscovery/urlfinder"><strong>urlfinder</strong></a> · 4 · &#11088; 927<br>
+  <a href="https://github.com/projectdiscovery/asnmap"><strong>asnmap</strong></a> · 3 · &#11088; 1.2k · <a href="https://github.com/projectdiscovery/asnmap/pull/844"><code>#844</code></a> · <a href="https://github.com/projectdiscovery/asnmap/pull/845"><code>#845</code></a><br>
+  <a href="https://github.com/projectdiscovery/chaos-client"><strong>chaos-client</strong></a> · 3 · &#11088; 898 · <a href="https://github.com/projectdiscovery/chaos-client/pull/639"><code>#639</code></a> · <a href="https://github.com/projectdiscovery/chaos-client/pull/637"><code>#637</code></a><br>
+  <a href="https://github.com/projectdiscovery/interactsh"><strong>interactsh</strong></a> · 3 · &#11088; 4.7k · <a href="https://github.com/projectdiscovery/interactsh/pull/1555"><code>#1555</code></a> · <a href="https://github.com/projectdiscovery/interactsh/pull/1558"><code>#1558</code></a><br>
+  <a href="https://github.com/projectdiscovery/naabu"><strong>naabu</strong></a> · 3 · &#11088; 6.4k · <a href="https://github.com/projectdiscovery/naabu/pull/1866"><code>#1866</code></a> · <a href="https://github.com/projectdiscovery/naabu/pull/1864"><code>#1864</code></a><br>
   <a href="https://github.com/projectdiscovery/rawhttp"><strong>rawhttp</strong></a> · 3 · &#11088; 167<br>
+  <a href="https://github.com/projectdiscovery/retryablehttp-go"><strong>retryablehttp-go</strong></a> · 3 · &#11088; 161 · <a href="https://github.com/projectdiscovery/retryablehttp-go/pull/639"><code>#639</code></a> · <a href="https://github.com/projectdiscovery/retryablehttp-go/pull/640"><code>#640</code></a><br>
+  <a href="https://github.com/projectdiscovery/shuffledns"><strong>shuffledns</strong></a> · 3 · &#11088; 1.7k · <a href="https://github.com/projectdiscovery/shuffledns/pull/797"><code>#797</code></a> · <a href="https://github.com/projectdiscovery/shuffledns/pull/796"><code>#796</code></a><br>
+  <a href="https://github.com/projectdiscovery/simplehttpserver"><strong>simplehttpserver</strong></a> · 3 · &#11088; 548 · <a href="https://github.com/projectdiscovery/simplehttpserver/pull/231"><code>#231</code></a> · <a href="https://github.com/projectdiscovery/simplehttpserver/pull/233"><code>#233</code></a><br>
   <a href="https://github.com/projectdiscovery/alterx"><strong>alterx</strong></a> · 2 · &#11088; 1k · <a href="https://github.com/projectdiscovery/alterx/pull/342"><code>#342</code></a> · <a href="https://github.com/projectdiscovery/alterx/pull/341"><code>#341</code></a><br>
 <sub>Go · scanner · HTTP probing · proxy · crawler · subnet math</sub>
     </td>
@@ -46,7 +62,7 @@
 <sub>Node · CLI · job-search tooling · updater</sub>
     </td>
     <td width="50%" valign="top">
-<a href="https://github.com/radareorg/radare2"><img src="https://github.com/radareorg.png?size=160" width="56" height="56" align="absmiddle" alt="radare2 logo"></a> <a href="https://github.com/radareorg/radare2"><strong>radare2</strong></a> · 60 merged PRs · <a href="https://github.com/radareorg/radare2/stargazers"><img src="https://img.shields.io/github/stars/radareorg/radare2?style=flat&label=stars&color=ffb700" alt="radareorg/radare2 stars"></a><br>
+<a href="https://github.com/radareorg/radare2"><img src="https://github.com/radareorg.png?size=160" width="56" height="56" align="absmiddle" alt="radare2 logo"></a> <a href="https://github.com/radareorg/radare2"><strong>radare2</strong></a> · 61 merged PRs · <a href="https://github.com/radareorg/radare2/stargazers"><img src="https://img.shields.io/github/stars/radareorg/radare2?style=flat&label=stars&color=ffb700" alt="radareorg/radare2 stars"></a><br>
   <a href="https://github.com/radareorg/radare2/pull/27679"><code>#27679</code></a> · Plist parsing: dict error-path leaks, bplist false and 64-bit ints fixed<br>
   <a href="https://github.com/radareorg/radare2/pull/27692"><code>#27692</code></a> · Big-number subtraction and division handle negative operands<br>
   <a href="https://github.com/radareorg/radare2/pull/27676"><code>#27676</code></a> · PowerPC assembler gains D-form, crN compares, rotates and trap immediates<br>
@@ -65,7 +81,7 @@
 <strong>PR Speedrun</strong>
 <!-- live:speedrun -->
 <p>
-  <strong>533</strong> merged PRs<br>
+  <strong>535</strong> merged PRs<br>
   <sub>October 25 to December 7, 2026, from the first merge to today. Merged PRs only, counted from GitHub.</sub>
 </p>
 <!-- /live:speedrun -->
