@@ -1,3 +1,5 @@
+[merged PRs](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Ahakarrr&type=pullrequests) · [open PRs](https://github.com/search?q=is%3Apr+is%3Aopen+author%3Ahakarrr&type=pullrequests)
+
 <!-- live:summary -->
 <p>
   <strong>533</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>86</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 7, 2026</sub>
@@ -77,8 +79,6 @@
 
 
 ### Find me
-
-[github.com/hakarrr](https://github.com/hakarrr) · [merged PRs](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Ahakarrr&type=pullrequests) · [open PRs](https://github.com/search?q=is%3Apr+is%3Aopen+author%3Ahakarrr&type=pullrequests)
 
 <details>
 <summary>PGP Fingerprint:</summary>
