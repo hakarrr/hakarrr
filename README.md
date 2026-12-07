@@ -2,7 +2,7 @@
 
 <!-- live:summary -->
 <p>
-  <strong>535</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>86</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 7, 2026</sub>
+  <strong>535</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>85</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 7, 2026</sub>
 </p>
 <!-- /live:summary -->
 
@@ -39,6 +39,15 @@
   <a href="https://github.com/projectdiscovery/shuffledns"><strong>shuffledns</strong></a> · 3 · &#11088; 1.7k · <a href="https://github.com/projectdiscovery/shuffledns/pull/797"><code>#797</code></a> · <a href="https://github.com/projectdiscovery/shuffledns/pull/796"><code>#796</code></a><br>
   <a href="https://github.com/projectdiscovery/simplehttpserver"><strong>simplehttpserver</strong></a> · 3 · &#11088; 548 · <a href="https://github.com/projectdiscovery/simplehttpserver/pull/231"><code>#231</code></a> · <a href="https://github.com/projectdiscovery/simplehttpserver/pull/233"><code>#233</code></a><br>
   <a href="https://github.com/projectdiscovery/alterx"><strong>alterx</strong></a> · 2 · &#11088; 1k · <a href="https://github.com/projectdiscovery/alterx/pull/342"><code>#342</code></a> · <a href="https://github.com/projectdiscovery/alterx/pull/341"><code>#341</code></a><br>
+  <a href="https://github.com/projectdiscovery/goflags"><strong>goflags</strong></a> · 2 · &#11088; 95 · <a href="https://github.com/projectdiscovery/goflags/pull/271"><code>#271</code></a> · <a href="https://github.com/projectdiscovery/goflags/pull/270"><code>#270</code></a><br>
+  <a href="https://github.com/projectdiscovery/gologger"><strong>gologger</strong></a> · 2 · &#11088; 99 · <a href="https://github.com/projectdiscovery/gologger/pull/173"><code>#173</code></a> · <a href="https://github.com/projectdiscovery/gologger/pull/172"><code>#172</code></a><br>
+  <a href="https://github.com/projectdiscovery/hmap"><strong>hmap</strong></a> · 2 · &#11088; 64 · <a href="https://github.com/projectdiscovery/hmap/pull/239"><code>#239</code></a> · <a href="https://github.com/projectdiscovery/hmap/pull/238"><code>#238</code></a><br>
+  <a href="https://github.com/projectdiscovery/pdtm"><strong>pdtm</strong></a> · 2 · &#11088; 1.2k · <a href="https://github.com/projectdiscovery/pdtm/pull/476"><code>#476</code></a> · <a href="https://github.com/projectdiscovery/pdtm/pull/475"><code>#475</code></a><br>
+  <a href="https://github.com/projectdiscovery/subfinder"><strong>subfinder</strong></a> · 2 · &#11088; 14.9k · <a href="https://github.com/projectdiscovery/subfinder/pull/2054"><code>#2054</code></a> · <a href="https://github.com/projectdiscovery/subfinder/pull/2055"><code>#2055</code></a><br>
+  <a href="https://github.com/projectdiscovery/vulnx"><strong>vulnx</strong></a> · 2 · &#11088; 2.8k · <a href="https://github.com/projectdiscovery/vulnx/pull/534"><code>#534</code></a> · <a href="https://github.com/projectdiscovery/vulnx/pull/533"><code>#533</code></a><br>
+  <a href="https://github.com/projectdiscovery/fastdialer"><strong>fastdialer</strong></a> · 1 · &#11088; 70 · <a href="https://github.com/projectdiscovery/fastdialer/pull/670"><code>#670</code></a><br>
+  <a href="https://github.com/projectdiscovery/ipranger"><strong>ipranger</strong></a> · 1 · &#11088; 75 · <a href="https://github.com/projectdiscovery/ipranger/pull/197"><code>#197</code></a><br>
+  <a href="https://github.com/projectdiscovery/retryabledns"><strong>retryabledns</strong></a> · 1 · &#11088; 143 · <a href="https://github.com/projectdiscovery/retryabledns/pull/343"><code>#343</code></a><br>
 <sub>Go · scanner · HTTP probing · proxy · crawler · subnet math</sub>
     </td>
     <td width="50%" valign="top">
