@@ -2,19 +2,19 @@
 
 <!-- live:summary -->
 <p>
-  <strong>564</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>84</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 8, 2026</sub>
+  <strong>585</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>84</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 8, 2026</sub>
 </p>
 <!-- /live:summary -->
 
 <table>
   <tr>
     <td width="50%" valign="top">
-<a href="https://github.com/projectdiscovery"><img src="https://github.com/projectdiscovery.png?size=160" width="56" height="56" align="absmiddle" alt="ProjectDiscovery logo"></a> <a href="https://github.com/projectdiscovery"><strong>ProjectDiscovery</strong></a> · 238 merged PRs · <img src="https://img.shields.io/badge/stars%20across%20contributed%20repos-116.2k-ffb700?style=flat" alt="combined stars across the ProjectDiscovery repos contributed to"><br>
-  <a href="https://github.com/projectdiscovery/nuclei"><strong>Nuclei</strong></a> · 58 · &#11088; 33.5k<br>
+<a href="https://github.com/projectdiscovery"><img src="https://github.com/projectdiscovery.png?size=160" width="56" height="56" align="absmiddle" alt="ProjectDiscovery logo"></a> <a href="https://github.com/projectdiscovery"><strong>ProjectDiscovery</strong></a> · 253 merged PRs · <img src="https://img.shields.io/badge/stars%20across%20contributed%20repos-116.2k-ffb700?style=flat" alt="combined stars across the ProjectDiscovery repos contributed to"><br>
+  <a href="https://github.com/projectdiscovery/nuclei"><strong>Nuclei</strong></a> · 73 · &#11088; 33.5k<br>
   <a href="https://github.com/projectdiscovery/nuclei/pull/8093"><code>#8093</code></a> · Cached template verification verdicts are no longer trusted<br>
   <a href="https://github.com/projectdiscovery/nuclei/pull/8370"><code>#8370</code></a> · File, stream and OpenAPI reads are bounded<br>
   <a href="https://github.com/projectdiscovery/nuclei/pull/8369"><code>#8369</code></a> · Fuzz analyzer cookie payloads stay byte-for-byte<br>
-  <sub>+ 55 more</sub><br>
+  <sub>+ 70 more</sub><br>
   <a href="https://github.com/projectdiscovery/katana"><strong>katana</strong></a> · 30 · &#11088; 17.9k<br>
   <a href="https://github.com/projectdiscovery/httpx"><strong>httpx</strong></a> · 15 · &#11088; 10.7k · <a href="https://github.com/projectdiscovery/httpx/pull/2802"><code>#2802</code></a> · <a href="https://github.com/projectdiscovery/httpx/pull/2791"><code>#2791</code></a> · <a href="https://github.com/projectdiscovery/httpx/pull/2789"><code>#2789</code></a><br>
   <a href="https://github.com/projectdiscovery/cloudlist"><strong>cloudlist</strong></a> · 14 · &#11088; 1.1k · <a href="https://github.com/projectdiscovery/cloudlist/pull/858"><code>#858</code></a> · <a href="https://github.com/projectdiscovery/cloudlist/pull/843"><code>#843</code></a><br>
@@ -35,7 +35,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-<a href="https://github.com/career-ops-hq/career-ops"><img src="https://github.com/career-ops-hq.png?size=160" width="56" height="56" align="absmiddle" alt="career-ops logo"></a> <a href="https://github.com/career-ops-hq/career-ops"><strong>career-ops</strong></a> · 92 merged PRs · <a href="https://github.com/career-ops-hq/career-ops/stargazers"><img src="https://img.shields.io/github/stars/career-ops-hq/career-ops?style=flat&label=stars&color=ffb700" alt="career-ops-hq/career-ops stars"></a><br>
+<a href="https://github.com/career-ops-hq/career-ops"><img src="https://github.com/career-ops-hq.png?size=160" width="56" height="56" align="absmiddle" alt="career-ops logo"></a> <a href="https://github.com/career-ops-hq/career-ops"><strong>career-ops</strong></a> · 93 merged PRs · <a href="https://github.com/career-ops-hq/career-ops/stargazers"><img src="https://img.shields.io/github/stars/career-ops-hq/career-ops?style=flat&label=stars&color=ffb700" alt="career-ops-hq/career-ops stars"></a><br>
   <a href="https://github.com/career-ops-hq/career-ops/pull/7250"><code>#7250</code></a> · Update validates the target manifest&#x27;s user paths<br>
   <a href="https://github.com/career-ops-hq/career-ops/pull/7251"><code>#7251</code></a> · Local plugins and the lock are preserved across updates<br>
   <a href="https://github.com/career-ops-hq/career-ops/pull/7247"><code>#7247</code></a> · Interactive update steps run in the updater&#x27;s target checkout<br>
@@ -62,7 +62,7 @@
 <strong>PR Speedrun</strong>
 <!-- live:speedrun -->
 <p>
-  <strong>564</strong> merged PRs<br>
+  <strong>585</strong> merged PRs<br>
   <sub>October 25 to December 8, 2026, from the first merge to today. Merged PRs only, counted from GitHub.</sub>
 </p>
 <!-- /live:speedrun -->
