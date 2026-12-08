@@ -2,7 +2,7 @@
 
 <!-- live:summary -->
 <p>
-  <strong>652</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>85</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 9, 2026</sub>
+  <strong>685</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>85</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 9, 2026</sub>
 </p>
 <!-- /live:summary -->
 
@@ -43,7 +43,7 @@
 <sub>Node · CLI · job-search tooling · updater</sub>
     </td>
     <td width="50%" valign="top">
-<a href="https://github.com/radareorg/radare2"><img src="https://github.com/radareorg.png?size=160" width="56" height="56" align="absmiddle" alt="radare2 logo"></a> <a href="https://github.com/radareorg/radare2"><strong>radare2</strong></a> · 85 merged PRs · <a href="https://github.com/radareorg/radare2/stargazers"><img src="https://img.shields.io/github/stars/radareorg/radare2?style=flat&label=stars&color=ffb700" alt="radareorg/radare2 stars"></a><br>
+<a href="https://github.com/radareorg/radare2"><img src="https://github.com/radareorg.png?size=160" width="56" height="56" align="absmiddle" alt="radare2 logo"></a> <a href="https://github.com/radareorg/radare2"><strong>radare2</strong></a> · 118 merged PRs · <a href="https://github.com/radareorg/radare2/stargazers"><img src="https://img.shields.io/github/stars/radareorg/radare2?style=flat&label=stars&color=ffb700" alt="radareorg/radare2 stars"></a><br>
   <a href="https://github.com/radareorg/radare2/pull/27679"><code>#27679</code></a> · Plist parsing: dict error-path leaks, bplist false and 64-bit ints fixed<br>
   <a href="https://github.com/radareorg/radare2/pull/27692"><code>#27692</code></a> · Big-number subtraction and division handle negative operands<br>
   <a href="https://github.com/radareorg/radare2/pull/27676"><code>#27676</code></a> · PowerPC assembler gains D-form, crN compares, rotates and trap immediates<br>
@@ -62,7 +62,7 @@
 <strong>PR Speedrun</strong>
 <!-- live:speedrun -->
 <p>
-  <strong>652</strong> merged PRs<br>
+  <strong>685</strong> merged PRs<br>
   <sub>October 25 to December 9, 2026, from the first merge to today. Merged PRs only, counted from GitHub.</sub>
 </p>
 <!-- /live:speedrun -->

@@ -48,12 +48,17 @@ def day(d):
 def main():
     prs = merged_prs()
     now = datetime.now(IST)
-    total = len(prs)
+    # radare2: trufae squash-merges by hand and closes the PR without a GitHub
+    # merged_at, so is:merged misses them. Master-verified hakarrr commits from
+    # closed-unmerged PRs (tiers A and B only), counted 2026-12-09.
+    RADARE2_LANDED_NOT_MARKED_MERGED = 33
+    total = len(prs) + RADARE2_LANDED_NOT_MARKED_MERGED
     first = min(t for _, t in prs).astimezone(IST)
     days = (now.date() - first.date()).days + 1
     counts = {}
     for repo, _ in prs:
         counts[repo.lower()] = counts.get(repo.lower(), 0) + 1
+    counts["radareorg/radare2"] = counts.get("radareorg/radare2", 0) + RADARE2_LANDED_NOT_MARKED_MERGED
 
     text = open(README, encoding="utf-8").read()
     names = {}
