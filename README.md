@@ -23,14 +23,12 @@
 <sub>Go · scanner · HTTP probing · proxy · crawler · subnet math</sub>
     </td>
     <td width="50%" valign="top">
-<a href="https://github.com/soxoj/maigret"><img src="https://github.com/soxoj.png?size=160" width="56" height="56" align="absmiddle" alt="Maigret logo"></a> <a href="https://github.com/soxoj/maigret"><strong>Maigret</strong></a> · 78 merged PRs · <a href="https://github.com/soxoj/maigret/stargazers"><img src="https://img.shields.io/github/stars/soxoj/maigret?style=flat&label=stars&color=ffb700" alt="soxoj/maigret stars"></a><br>
-  <a href="https://github.com/soxoj/maigret/pull/3556"><code>#3556</code></a> · Web UI POST routes now require a CSRF token<br>
-  <a href="https://github.com/soxoj/maigret/pull/3531"><code>#3531</code></a> · Untrusted values are escaped in the Markdown report<br>
-  <a href="https://github.com/soxoj/maigret/pull/3455"><code>#3455</code></a> · Web reports for colliding sanitized usernames are preserved<br>
-  <a href="https://github.com/soxoj/maigret/pull/3454"><code>#3454</code></a> · Classic web searches started in the same second are isolated<br>
-  <a href="https://github.com/soxoj/maigret/pull/3612"><code>#3612</code></a> · An existing activation cache file gets tighter permissions<br>
-  <sub>+ 73 more</sub><br>
-<sub>Python · OSINT · false-positive site checks · reports</sub>
+<a href="https://github.com/career-ops-hq/career-ops"><img src="https://github.com/career-ops-hq.png?size=160" width="56" height="56" align="absmiddle" alt="career-ops logo"></a> <a href="https://github.com/career-ops-hq/career-ops"><strong>career-ops</strong></a> · 98 merged PRs · <a href="https://github.com/career-ops-hq/career-ops/stargazers"><img src="https://img.shields.io/github/stars/career-ops-hq/career-ops?style=flat&label=stars&color=ffb700" alt="career-ops-hq/career-ops stars"></a><br>
+  <a href="https://github.com/career-ops-hq/career-ops/pull/7250"><code>#7250</code></a> · Update validates the target manifest&#x27;s user paths<br>
+  <a href="https://github.com/career-ops-hq/career-ops/pull/7251"><code>#7251</code></a> · Local plugins and the lock are preserved across updates<br>
+  <a href="https://github.com/career-ops-hq/career-ops/pull/7247"><code>#7247</code></a> · Interactive update steps run in the updater&#x27;s target checkout<br>
+  <a href="https://github.com/career-ops-hq/career-ops/pull/8061"><code>#8061</code></a> · An application&#x27;s follow-up questions are answered from the job page<br>
+<sub>Node · CLI · job-search tooling · updater</sub>
     </td>
   </tr>
   <tr>
@@ -43,12 +41,14 @@
 <sub>C · reverse engineering · binary formats</sub>
     </td>
     <td width="50%" valign="top">
-<a href="https://github.com/career-ops-hq/career-ops"><img src="https://github.com/career-ops-hq.png?size=160" width="56" height="56" align="absmiddle" alt="career-ops logo"></a> <a href="https://github.com/career-ops-hq/career-ops"><strong>career-ops</strong></a> · 98 merged PRs · <a href="https://github.com/career-ops-hq/career-ops/stargazers"><img src="https://img.shields.io/github/stars/career-ops-hq/career-ops?style=flat&label=stars&color=ffb700" alt="career-ops-hq/career-ops stars"></a><br>
-  <a href="https://github.com/career-ops-hq/career-ops/pull/7250"><code>#7250</code></a> · Update validates the target manifest&#x27;s user paths<br>
-  <a href="https://github.com/career-ops-hq/career-ops/pull/7251"><code>#7251</code></a> · Local plugins and the lock are preserved across updates<br>
-  <a href="https://github.com/career-ops-hq/career-ops/pull/7247"><code>#7247</code></a> · Interactive update steps run in the updater&#x27;s target checkout<br>
-  <a href="https://github.com/career-ops-hq/career-ops/pull/8061"><code>#8061</code></a> · An application&#x27;s follow-up questions are answered from the job page<br>
-<sub>Node · CLI · job-search tooling · updater</sub>
+<a href="https://github.com/soxoj/maigret"><img src="https://github.com/soxoj.png?size=160" width="56" height="56" align="absmiddle" alt="Maigret logo"></a> <a href="https://github.com/soxoj/maigret"><strong>Maigret</strong></a> · 78 merged PRs · <a href="https://github.com/soxoj/maigret/stargazers"><img src="https://img.shields.io/github/stars/soxoj/maigret?style=flat&label=stars&color=ffb700" alt="soxoj/maigret stars"></a><br>
+  <a href="https://github.com/soxoj/maigret/pull/3556"><code>#3556</code></a> · Web UI POST routes now require a CSRF token<br>
+  <a href="https://github.com/soxoj/maigret/pull/3531"><code>#3531</code></a> · Untrusted values are escaped in the Markdown report<br>
+  <a href="https://github.com/soxoj/maigret/pull/3455"><code>#3455</code></a> · Web reports for colliding sanitized usernames are preserved<br>
+  <a href="https://github.com/soxoj/maigret/pull/3454"><code>#3454</code></a> · Classic web searches started in the same second are isolated<br>
+  <a href="https://github.com/soxoj/maigret/pull/3612"><code>#3612</code></a> · An existing activation cache file gets tighter permissions<br>
+  <sub>+ 73 more</sub><br>
+<sub>Python · OSINT · false-positive site checks · reports</sub>
     </td>
   </tr>
 </table>
