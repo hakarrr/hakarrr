@@ -2,7 +2,7 @@
 
 <!-- live:summary -->
 <p>
-  <strong>736</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>87</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 9, 2026</sub>
+  <strong>741</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>89</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 9, 2026</sub>
 </p>
 <!-- /live:summary -->
 
@@ -33,7 +33,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-<a href="https://github.com/radareorg/radare2"><img src="https://github.com/radareorg.png?size=160" width="56" height="56" align="absmiddle" alt="radare2 logo"></a> <a href="https://github.com/radareorg/radare2"><strong>radare2</strong></a> · 119 merged PRs · <a href="https://github.com/radareorg/radare2/stargazers"><img src="https://img.shields.io/github/stars/radareorg/radare2?style=flat&label=stars&color=ffb700" alt="radareorg/radare2 stars"></a><br>
+<a href="https://github.com/radareorg/radare2"><img src="https://github.com/radareorg.png?size=160" width="56" height="56" align="absmiddle" alt="radare2 logo"></a> <a href="https://github.com/radareorg/radare2"><strong>radare2</strong></a> · 120 merged PRs · <a href="https://github.com/radareorg/radare2/stargazers"><img src="https://img.shields.io/github/stars/radareorg/radare2?style=flat&label=stars&color=ffb700" alt="radareorg/radare2 stars"></a><br>
   <a href="https://github.com/radareorg/radare2/pull/27679"><code>#27679</code></a> · Plist parsing: dict error-path leaks, bplist false and 64-bit ints fixed<br>
   <a href="https://github.com/radareorg/radare2/pull/27692"><code>#27692</code></a> · Big-number subtraction and division handle negative operands<br>
   <a href="https://github.com/radareorg/radare2/pull/27676"><code>#27676</code></a> · PowerPC assembler gains D-form, crN compares, rotates and trap immediates<br>
@@ -41,13 +41,13 @@
 <sub>C · reverse engineering · binary formats</sub>
     </td>
     <td width="50%" valign="top">
-<a href="https://github.com/soxoj/maigret"><img src="https://github.com/soxoj.png?size=160" width="56" height="56" align="absmiddle" alt="Maigret logo"></a> <a href="https://github.com/soxoj/maigret"><strong>Maigret</strong></a> · 78 merged PRs · <a href="https://github.com/soxoj/maigret/stargazers"><img src="https://img.shields.io/github/stars/soxoj/maigret?style=flat&label=stars&color=ffb700" alt="soxoj/maigret stars"></a><br>
+<a href="https://github.com/soxoj/maigret"><img src="https://github.com/soxoj.png?size=160" width="56" height="56" align="absmiddle" alt="Maigret logo"></a> <a href="https://github.com/soxoj/maigret"><strong>Maigret</strong></a> · 80 merged PRs · <a href="https://github.com/soxoj/maigret/stargazers"><img src="https://img.shields.io/github/stars/soxoj/maigret?style=flat&label=stars&color=ffb700" alt="soxoj/maigret stars"></a><br>
   <a href="https://github.com/soxoj/maigret/pull/3556"><code>#3556</code></a> · Web UI POST routes now require a CSRF token<br>
   <a href="https://github.com/soxoj/maigret/pull/3531"><code>#3531</code></a> · Untrusted values are escaped in the Markdown report<br>
   <a href="https://github.com/soxoj/maigret/pull/3455"><code>#3455</code></a> · Web reports for colliding sanitized usernames are preserved<br>
   <a href="https://github.com/soxoj/maigret/pull/3454"><code>#3454</code></a> · Classic web searches started in the same second are isolated<br>
   <a href="https://github.com/soxoj/maigret/pull/3612"><code>#3612</code></a> · An existing activation cache file gets tighter permissions<br>
-  <sub>+ 73 more</sub><br>
+  <sub>+ 75 more</sub><br>
 <sub>Python · OSINT · false-positive site checks · reports</sub>
     </td>
   </tr>
@@ -62,7 +62,7 @@
 <strong>PR Speedrun</strong>
 <!-- live:speedrun -->
 <p>
-  <strong>736</strong> merged PRs<br>
+  <strong>741</strong> merged PRs<br>
   <sub>October 25 to December 9, 2026, from the first merge to today. Merged PRs only, counted from GitHub.</sub>
 </p>
 <!-- /live:speedrun -->
