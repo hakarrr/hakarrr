@@ -2,24 +2,24 @@
 
 <!-- live:summary -->
 <p>
-  <strong>771</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>90</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 10, 2026</sub>
+  <strong>787</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>90</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 10, 2026</sub>
 </p>
 <!-- /live:summary -->
 
 <table>
   <tr>
     <td width="50%" valign="top">
-<a href="https://github.com/projectdiscovery"><img src="https://github.com/projectdiscovery.png?size=160" width="56" height="56" align="absmiddle" alt="ProjectDiscovery logo"></a> <a href="https://github.com/projectdiscovery"><strong>ProjectDiscovery</strong></a> · 363 merged PRs · <img src="https://img.shields.io/badge/stars%20across%20contributed%20repos-116.2k-ffb700?style=flat" alt="combined stars across the ProjectDiscovery repos contributed to"><br>
-  <a href="https://github.com/projectdiscovery/nuclei"><strong>Nuclei</strong></a> · 121 · &#11088; 33.5k<br>
+<a href="https://github.com/projectdiscovery"><img src="https://github.com/projectdiscovery.png?size=160" width="56" height="56" align="absmiddle" alt="ProjectDiscovery logo"></a> <a href="https://github.com/projectdiscovery"><strong>ProjectDiscovery</strong></a> · 377 merged PRs · <img src="https://img.shields.io/badge/stars%20across%20contributed%20repos-116.7k-ffb700?style=flat" alt="combined stars across the ProjectDiscovery repos contributed to"><br>
+  <a href="https://github.com/projectdiscovery/nuclei"><strong>Nuclei</strong></a> · 127 · &#11088; 33.7k<br>
   <a href="https://github.com/projectdiscovery/nuclei/pull/8093"><code>#8093</code></a> · Cached template verification verdicts are no longer trusted<br>
   <a href="https://github.com/projectdiscovery/nuclei/pull/8370"><code>#8370</code></a> · File, stream and OpenAPI reads are bounded<br>
   <a href="https://github.com/projectdiscovery/nuclei/pull/8369"><code>#8369</code></a> · Fuzz analyzer cookie payloads stay byte-for-byte<br>
-  <sub>+ 118 more</sub><br>
-  <a href="https://github.com/projectdiscovery/katana"><strong>katana</strong></a> · 50 · &#11088; 17.9k<br>
+  <sub>+ 124 more</sub><br>
+  <a href="https://github.com/projectdiscovery/katana"><strong>katana</strong></a> · 58 · &#11088; 18.0k<br>
   <a href="https://github.com/projectdiscovery/httpx"><strong>httpx</strong></a> · 17 · &#11088; 10.7k · <a href="https://github.com/projectdiscovery/httpx/pull/2802"><code>#2802</code></a> · <a href="https://github.com/projectdiscovery/httpx/pull/2791"><code>#2791</code></a> · <a href="https://github.com/projectdiscovery/httpx/pull/2789"><code>#2789</code></a><br>
   <a href="https://github.com/projectdiscovery/cloudlist"><strong>cloudlist</strong></a> · 16 · &#11088; 1.1k · <a href="https://github.com/projectdiscovery/cloudlist/pull/858"><code>#858</code></a> · <a href="https://github.com/projectdiscovery/cloudlist/pull/843"><code>#843</code></a><br>
   <a href="https://github.com/projectdiscovery/uncover"><strong>uncover</strong></a> · 13 · &#11088; 3.1k · <a href="https://github.com/projectdiscovery/uncover/pull/831"><code>#831</code></a> · <a href="https://github.com/projectdiscovery/uncover/pull/830"><code>#830</code></a><br>
-  <sub>+ 135 more across 31 repos</sub><br>
+  <sub>+ 146 more across 31 repos</sub><br>
 <sub>Go · scanner · HTTP probing · proxy · crawler · subnet math</sub>
     </td>
     <td width="50%" valign="top">
@@ -33,7 +33,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-<a href="https://github.com/radareorg/radare2"><img src="https://github.com/radareorg.png?size=160" width="56" height="56" align="absmiddle" alt="radare2 logo"></a> <a href="https://github.com/radareorg/radare2"><strong>radare2</strong></a> · 120 merged PRs · <a href="https://github.com/radareorg/radare2/stargazers"><img src="https://img.shields.io/github/stars/radareorg/radare2?style=flat&label=stars&color=ffb700" alt="radareorg/radare2 stars"></a><br>
+<a href="https://github.com/radareorg/radare2"><img src="https://github.com/radareorg.png?size=160" width="56" height="56" align="absmiddle" alt="radare2 logo"></a> <a href="https://github.com/radareorg/radare2"><strong>radare2</strong></a> · 121 merged PRs · <a href="https://github.com/radareorg/radare2/stargazers"><img src="https://img.shields.io/github/stars/radareorg/radare2?style=flat&label=stars&color=ffb700" alt="radareorg/radare2 stars"></a><br>
   <a href="https://github.com/radareorg/radare2/pull/27679"><code>#27679</code></a> · Plist parsing: dict error-path leaks, bplist false and 64-bit ints fixed<br>
   <a href="https://github.com/radareorg/radare2/pull/27692"><code>#27692</code></a> · Big-number subtraction and division handle negative operands<br>
   <a href="https://github.com/radareorg/radare2/pull/27676"><code>#27676</code></a> · PowerPC assembler gains D-form, crN compares, rotates and trap immediates<br>
@@ -41,13 +41,13 @@
 <sub>C · reverse engineering · binary formats</sub>
     </td>
     <td width="50%" valign="top">
-<a href="https://github.com/soxoj/maigret"><img src="https://github.com/soxoj.png?size=160" width="56" height="56" align="absmiddle" alt="Maigret logo"></a> <a href="https://github.com/soxoj/maigret"><strong>Maigret</strong></a> · 80 merged PRs · <a href="https://github.com/soxoj/maigret/stargazers"><img src="https://img.shields.io/github/stars/soxoj/maigret?style=flat&label=stars&color=ffb700" alt="soxoj/maigret stars"></a><br>
+<a href="https://github.com/soxoj/maigret"><img src="https://github.com/soxoj.png?size=160" width="56" height="56" align="absmiddle" alt="Maigret logo"></a> <a href="https://github.com/soxoj/maigret"><strong>Maigret</strong></a> · 81 merged PRs · <a href="https://github.com/soxoj/maigret/stargazers"><img src="https://img.shields.io/github/stars/soxoj/maigret?style=flat&label=stars&color=ffb700" alt="soxoj/maigret stars"></a><br>
   <a href="https://github.com/soxoj/maigret/pull/3556"><code>#3556</code></a> · Web UI POST routes now require a CSRF token<br>
   <a href="https://github.com/soxoj/maigret/pull/3531"><code>#3531</code></a> · Untrusted values are escaped in the Markdown report<br>
   <a href="https://github.com/soxoj/maigret/pull/3455"><code>#3455</code></a> · Web reports for colliding sanitized usernames are preserved<br>
   <a href="https://github.com/soxoj/maigret/pull/3454"><code>#3454</code></a> · Classic web searches started in the same second are isolated<br>
   <a href="https://github.com/soxoj/maigret/pull/3612"><code>#3612</code></a> · An existing activation cache file gets tighter permissions<br>
-  <sub>+ 75 more</sub><br>
+  <sub>+ 76 more</sub><br>
 <sub>Python · OSINT · false-positive site checks · reports</sub>
     </td>
   </tr>
@@ -62,7 +62,7 @@
 <strong>PR Speedrun</strong>
 <!-- live:speedrun -->
 <p>
-  <strong>771</strong> merged PRs<br>
+  <strong>787</strong> merged PRs<br>
   <sub>October 25 to December 10, 2026, from the first merge to today. Merged PRs only, counted from GitHub.</sub>
 </p>
 <!-- /live:speedrun -->

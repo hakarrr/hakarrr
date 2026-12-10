@@ -1,14 +1,25 @@
 import json
 import os
 import re
+import time
+import urllib.error
 import urllib.request
 from datetime import datetime, timedelta, timezone
 
 USER = "hakarrr"
 README = "README.md"
-EXTRA = {}
 EXCLUDE = {"radareorg/radare2-testbins"}
 IST = timezone(timedelta(hours=5, minutes=30))
+
+# Repos listed as rows in the ProjectDiscovery cell; the "+ N more across M repos"
+# line covers every other ProjectDiscovery repo contributed to.
+PD_SHOWN = [
+    "projectdiscovery/nuclei",
+    "projectdiscovery/katana",
+    "projectdiscovery/httpx",
+    "projectdiscovery/cloudlist",
+    "projectdiscovery/uncover",
+]
 
 
 def api(url):
@@ -16,18 +27,26 @@ def api(url):
     token = os.environ.get("GITHUB_TOKEN")
     if token:
         req.add_header("Authorization", "Bearer " + token)
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.load(r)
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            if e.code in (403, 429) and attempt < 3:
+                time.sleep(15)
+                continue
+            raise
 
 
 def merged_prs():
     items = []
-    for page in range(1, 11):
+    for page in range(1, 16):
         q = "author:%s+is:pr+is:merged" % USER
         data = api("https://api.github.com/search/issues?q=%s&per_page=100&page=%d" % (q, page))
         items += data["items"]
         if len(data["items"]) < 100:
             break
+        time.sleep(2)
     out = []
     for it in items:
         repo = it["repository_url"].split("/repos/")[1]
@@ -39,6 +58,19 @@ def merged_prs():
         if merged_at:
             out.append((repo, datetime.fromisoformat(merged_at.replace("Z", "+00:00"))))
     return out
+
+
+_stars = {}
+
+
+def stars(repo):
+    if repo not in _stars:
+        _stars[repo] = api("https://api.github.com/repos/" + repo)["stargazers_count"]
+    return _stars[repo]
+
+
+def k(n):
+    return "%.1fk" % (n / 1000.0)
 
 
 def day(d):
@@ -66,11 +98,11 @@ def main():
         names[repo] = repo.split("/")[1]
     names["projectdiscovery"] = "ProjectDiscovery"
 
-    # per-repo rows: <a href=".../ORG/REPO"><strong>NAME</strong></a> · N ·
+    # per-repo rows: <a href=".../ORG/REPO"><strong>NAME</strong></a> · N · ⭐ 12.3k
     def repo_row(m):
-        n = counts.get(m.group(2).lower(), 0)
-        return "%s%d%s" % (m.group(1), n, m.group(3))
-    text = re.sub(r'(<a href="https://github\.com/([^/"]+/[^/"]+)"><strong>[^<]*</strong></a> · )\d+( · &#11088;)',
+        key = m.group(2).lower()
+        return "%s%d%s%s" % (m.group(1), counts.get(key, 0), m.group(3), k(stars(key)))
+    text = re.sub(r'(<a href="https://github\.com/([^/"]+/[^/"]+)"><strong>[^<]*</strong></a> · )\d+( · &#11088; )[\d.]+k',
                   repo_row, text)
 
     # headers: repo header = that repo; org header = real total across every repo in that org
@@ -92,6 +124,26 @@ def main():
     text_so_far = text
     text = re.sub(r'<sub>\+ \d+ more</sub>', more, text)
 
+    # ProjectDiscovery: combined stars across every PD repo contributed to,
+    # and the merged/repo remainder below the rows shown.
+    pd = [r for r in counts if r.startswith("projectdiscovery/")]
+    pd_stars = sum(stars(r) for r in pd)
+
+    def badge(m):
+        return m.group(1) + k(pd_stars) + m.group(2)
+    text, n = re.subn(r'(stars%20across%20contributed%20repos-)[\d.]+k(-ffb700)', badge, text)
+    if n != 1:
+        raise SystemExit("PD stars badge missing")
+
+    rest_merged = sum(counts[r] for r in pd) - sum(counts.get(r, 0) for r in PD_SHOWN)
+    rest_repos = len(pd) - len(PD_SHOWN)
+
+    def across(m):
+        return "<sub>+ %d more across %d repos</sub>" % (rest_merged, rest_repos)
+    text, n = re.subn(r'<sub>\+ \d+ more across \d+ repos</sub>', across, text)
+    if n != 1:
+        raise SystemExit("PD remainder line missing")
+
     top = []
     top_txt = "".join("&nbsp;&nbsp;·&nbsp;&nbsp;<strong>%d</strong> in %s" % (counts[r], names[r]) for r in top)
     date_to = "%s, %d" % (day(now), now.year)
@@ -111,7 +163,7 @@ def main():
             raise SystemExit("marker missing: " + key)
 
     open(README, "w", encoding="utf-8").write(text)
-    print(total, days, len(counts), top)
+    print(total, days, len(counts), top, pd_stars)
 
 
 main()
