@@ -8,7 +8,6 @@ from datetime import datetime, timedelta, timezone
 
 USER = "hakarrr"
 README = "README.md"
-EXCLUDE = {"radareorg/radare2-testbins"}
 IST = timezone(timedelta(hours=5, minutes=30))
 
 # Repos listed as rows in the ProjectDiscovery cell; the "+ N more across M repos"
@@ -52,8 +51,6 @@ def merged_prs():
         repo = it["repository_url"].split("/repos/")[1]
         if repo.split("/")[0].lower() == USER:
             continue
-        if repo.lower() in EXCLUDE:
-            continue
         merged_at = (it.get("pull_request") or {}).get("merged_at")
         if merged_at:
             out.append((repo, datetime.fromisoformat(merged_at.replace("Z", "+00:00"))))
@@ -80,17 +77,15 @@ def day(d):
 def main():
     prs = merged_prs()
     now = datetime.now(IST)
-    # radare2: trufae squash-merges by hand and closes the PR without a GitHub
-    # merged_at, so is:merged misses them. Master-verified hakarrr commits from
-    # closed-unmerged PRs (tiers A and B only), counted 2026-12-09.
-    RADARE2_LANDED_NOT_MARKED_MERGED = 33
-    total = len(prs) + RADARE2_LANDED_NOT_MARKED_MERGED
+    # Counts are GitHub merges only (is:merged). Hand-applied landings that
+    # closed without a GitHub merge are not counted. Rows aggregate by exact
+    # repo, so radare2 never picks up radareorg/radare2-testbins.
+    total = len(prs)
     first = min(t for _, t in prs).astimezone(IST)
     days = (now.date() - first.date()).days + 1
     counts = {}
     for repo, _ in prs:
         counts[repo.lower()] = counts.get(repo.lower(), 0) + 1
-    counts["radareorg/radare2"] = counts.get("radareorg/radare2", 0) + RADARE2_LANDED_NOT_MARKED_MERGED
 
     text = open(README, encoding="utf-8").read()
     names = {}
