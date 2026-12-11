@@ -2,20 +2,20 @@
 
 <!-- live:summary -->
 <p>
-  <strong>813</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>92</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 11, 2026</sub>
+  <strong>819</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>92</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 11, 2026</sub>
 </p>
 <!-- /live:summary -->
 
 <table>
   <tr>
     <td width="50%" valign="top">
-<a href="https://github.com/projectdiscovery"><img src="https://github.com/projectdiscovery.png?size=160" width="56" height="56" align="absmiddle" alt="ProjectDiscovery logo"></a> <a href="https://github.com/projectdiscovery"><strong>ProjectDiscovery</strong></a> · 419 merged PRs · <img src="https://img.shields.io/badge/stars%20across%20contributed%20repos-116.7k-ffb700?style=flat" alt="combined stars across the ProjectDiscovery repos contributed to"><br>
-  <a href="https://github.com/projectdiscovery/nuclei"><strong>Nuclei</strong></a> · 148 · &#11088; 33.7k<br>
+<a href="https://github.com/projectdiscovery"><img src="https://github.com/projectdiscovery.png?size=160" width="56" height="56" align="absmiddle" alt="ProjectDiscovery logo"></a> <a href="https://github.com/projectdiscovery"><strong>ProjectDiscovery</strong></a> · 425 merged PRs · <img src="https://img.shields.io/badge/stars%20across%20contributed%20repos-116.7k-ffb700?style=flat" alt="combined stars across the ProjectDiscovery repos contributed to"><br>
+  <a href="https://github.com/projectdiscovery/nuclei"><strong>Nuclei</strong></a> · 151 · &#11088; 33.7k<br>
   <a href="https://github.com/projectdiscovery/nuclei/pull/8093"><code>#8093</code></a> · Cached template verification verdicts are no longer trusted<br>
   <a href="https://github.com/projectdiscovery/nuclei/pull/8370"><code>#8370</code></a> · File, stream and OpenAPI reads are bounded<br>
   <a href="https://github.com/projectdiscovery/nuclei/pull/8369"><code>#8369</code></a> · Fuzz analyzer cookie payloads stay byte-for-byte<br>
-  <sub>+ 145 more</sub><br>
-  <a href="https://github.com/projectdiscovery/katana"><strong>katana</strong></a> · 67 · &#11088; 18.0k<br>
+  <sub>+ 148 more</sub><br>
+  <a href="https://github.com/projectdiscovery/katana"><strong>katana</strong></a> · 70 · &#11088; 18.0k<br>
   <a href="https://github.com/projectdiscovery/httpx"><strong>httpx</strong></a> · 17 · &#11088; 10.7k · <a href="https://github.com/projectdiscovery/httpx/pull/2802"><code>#2802</code></a> · <a href="https://github.com/projectdiscovery/httpx/pull/2791"><code>#2791</code></a> · <a href="https://github.com/projectdiscovery/httpx/pull/2789"><code>#2789</code></a><br>
   <a href="https://github.com/projectdiscovery/cloudlist"><strong>cloudlist</strong></a> · 16 · &#11088; 1.1k · <a href="https://github.com/projectdiscovery/cloudlist/pull/858"><code>#858</code></a> · <a href="https://github.com/projectdiscovery/cloudlist/pull/843"><code>#843</code></a><br>
   <a href="https://github.com/projectdiscovery/uncover"><strong>uncover</strong></a> · 15 · &#11088; 3.1k · <a href="https://github.com/projectdiscovery/uncover/pull/831"><code>#831</code></a> · <a href="https://github.com/projectdiscovery/uncover/pull/830"><code>#830</code></a><br>
@@ -62,7 +62,7 @@
 <strong>PR Speedrun</strong>
 <!-- live:speedrun -->
 <p>
-  <strong>813</strong> merged PRs<br>
+  <strong>819</strong> merged PRs<br>
   <sub>October 25 to December 11, 2026, from the first merge to today. Merged PRs only, counted from GitHub.</sub>
 </p>
 <!-- /live:speedrun -->
