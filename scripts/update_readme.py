@@ -77,9 +77,12 @@ def day(d):
 def main():
     prs = merged_prs()
     now = datetime.now(IST)
-    # Counts are GitHub merges only (is:merged). Hand-applied landings that
-    # closed without a GitHub merge are not counted. Rows aggregate by exact
-    # repo, so radare2 never picks up radareorg/radare2-testbins.
+    # The profile counts GitHub merges only (is:merged), by his decision on
+    # 11 December 2026: nothing inferred, nothing landed by hand. Hand-applied
+    # landings that closed without a GitHub merge are deliberately out, and the
+    # radare2 commits that never had a PR are not PRs at all. Do not add a
+    # hand-landed constant back here. Rows aggregate by exact repo, so radare2
+    # never picks up radareorg/radare2-testbins, which stays in the total.
     total = len(prs)
     first = min(t for _, t in prs).astimezone(IST)
     days = (now.date() - first.date()).days + 1
