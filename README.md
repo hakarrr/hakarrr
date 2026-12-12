@@ -69,7 +69,7 @@
     </td>
     <td width="50%" valign="top">
 <sub>Last played:</sub><br>
-<a href="https://music.apple.com/gb/album/the-nights-single/1444287107"><img src="https://github.com/hakarrr/hakarrr/blob/main/assets/music-card.svg?raw=true" height="120" alt="Last played: The Nights by Avicii"></a><br>
+<a href="https://music.apple.com/gb/album/forever-young/65122585?i=65122547"><img src="https://github.com/hakarrr/hakarrr/blob/main/assets/music-card.svg?raw=true" height="120" alt="Last played: Forever Young by Alphaville"></a><br>
 <img src="https://github.com/hakarrr/hakarrr/blob/main/assets/posters-strip.png?raw=true" width="420" alt="Stay rare, Prompts, A DNF is always better than a DNS, Freedom">
     </td>
   </tr>
