@@ -49,8 +49,6 @@ def merged_prs():
     out = []
     for it in items:
         repo = it["repository_url"].split("/repos/")[1]
-        if repo.split("/")[0].lower() == USER:
-            continue
         merged_at = (it.get("pull_request") or {}).get("merged_at")
         if merged_at:
             out.append((repo, datetime.fromisoformat(merged_at.replace("Z", "+00:00"))))
@@ -75,7 +73,13 @@ def day(d):
 
 
 def main():
-    prs = merged_prs()
+    all_prs = merged_prs()
+    # Headline total counts every repo, so it matches the logged-out search
+    # is:pr is:merged author:hakarrr that the README links to.
+    total = len(all_prs)
+    # Rows, repo count and the org headers stay external-only: repositories
+    # this account does not own.
+    prs = [(r, t) for r, t in all_prs if r.split("/")[0].lower() != USER]
     now = datetime.now(IST)
     # The profile counts GitHub merges only (is:merged), by his decision on
     # 11 December 2026: nothing inferred, nothing landed by hand. Hand-applied
@@ -83,8 +87,7 @@ def main():
     # radare2 commits that never had a PR are not PRs at all. Do not add a
     # hand-landed constant back here. Rows aggregate by exact repo, so radare2
     # never picks up radareorg/radare2-testbins, which stays in the total.
-    total = len(prs)
-    first = min(t for _, t in prs).astimezone(IST)
+    first = min(t for _, t in all_prs).astimezone(IST)
     days = (now.date() - first.date()).days + 1
     counts = {}
     for repo, _ in prs:
@@ -148,8 +151,10 @@ def main():
 
     speed = (
         "<p>\n  <strong>%d</strong> merged PRs<br>\n"
-        "  <sub>%s to %s, from the first merge to today. Merged PRs only, counted from GitHub.</sub>\n</p>"
-        % (total, day(first), date_to))
+        "  <sub>%s to %s, from the first merge to today. Merged PRs only, from GitHub search "
+        "<code>is:pr is:merged author:hakarrr</code> (%d logged out). Outside this account's own "
+        "repositories: %d, across %d repositories (<code>-user:hakarrr</code>).</sub>\n</p>"
+        % (total, day(first), date_to, total, len(prs), len(counts)))
     summary = (
         "<p>\n  <strong>%d</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>%d</strong> upstream repositories%s"
         "&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of %s</sub>\n</p>" % (total, len(counts), top_txt, date_to))
