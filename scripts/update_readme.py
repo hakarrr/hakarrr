@@ -38,21 +38,76 @@ def api(url):
 
 
 def merged_prs():
-    items = []
-    for page in range(1, 16):
-        q = "author:%s+is:pr+is:merged" % USER
-        data = api("https://api.github.com/search/issues?q=%s&per_page=100&page=%d" % (q, page))
-        items += data["items"]
-        if len(data["items"]) < 100:
-            break
-        time.sleep(2)
+    """Return public merged-PR rows and an exact total_count-derived total.
+
+    Search is capped at 1,000 results per query. Use total_count directly when
+    the public total is below the cap. Above it, partition by creation year
+    (then recursively split any still-capped range) and sum those exact counts.
+    Pages are used only for the per-repository breakdown, and are validated
+    against each total_count so an incomplete fetch fails closed.
+    """
+    from datetime import date, timedelta
+
     out = []
-    for it in items:
-        repo = it["repository_url"].split("/repos/")[1]
-        merged_at = (it.get("pull_request") or {}).get("merged_at")
-        if merged_at:
-            out.append((repo, datetime.fromisoformat(merged_at.replace("Z", "+00:00"))))
-    return out
+    seen = set()
+    total = 0
+    this_year = datetime.now(IST).year
+
+    def fetch(start=None, end=None, page=1):
+        q = "author:%s+is:pr+is:merged+is:public" % USER
+        if start is not None:
+            q += "+created:%s..%s" % (start.isoformat(), end.isoformat())
+        return api("https://api.github.com/search/issues?q=%s&per_page=100&page=%d" % (q, page))
+
+    def collect(start, end, first):
+        nonlocal total
+        count = first["total_count"]
+        if first.get("incomplete_results"):
+            raise RuntimeError("GitHub returned incomplete results for %s..%s" % (start, end))
+        if count >= 1000:
+            if start >= end:
+                raise RuntimeError("Single-day search reached GitHub's 1,000-result cap: %s" % start)
+            midpoint = start + (end - start) // 2
+            left_end = midpoint
+            right_start = midpoint + timedelta(days=1)
+            collect(start, left_end, fetch(start, left_end, 1))
+            collect(right_start, end, fetch(right_start, end, 1))
+            return
+
+        total += count
+        pages = (count + 99) // 100
+        range_ids = set()
+        for page in range(1, pages + 1):
+            data = first if page == 1 else fetch(start, end, page)
+            if data.get("incomplete_results"):
+                raise RuntimeError("GitHub returned incomplete page %d for %s..%s" % (page, start, end))
+            for it in data["items"]:
+                repo = it["repository_url"].split("/repos/")[1]
+                key = (repo.lower(), it["number"])
+                if key in range_ids:
+                    continue
+                range_ids.add(key)
+                if key in seen:
+                    continue
+                seen.add(key)
+                merged_at = (it.get("pull_request") or {}).get("merged_at")
+                if merged_at:
+                    out.append((repo, datetime.fromisoformat(merged_at.replace("Z", "+00:00"))))
+        if len(range_ids) != count:
+            raise RuntimeError("GitHub count/page mismatch for %s..%s: %d != %d" % (start, end, len(range_ids), count))
+
+    all_public = fetch()
+    if all_public.get("incomplete_results"):
+        raise RuntimeError("GitHub returned incomplete public merged-PR count")
+    if all_public["total_count"] < 1000:
+        collect(None, None, all_public)
+    else:
+        for year in range(2008, this_year + 1):
+            start, end = date(year, 1, 1), date(year, 12, 31)
+            collect(start, end, fetch(start, end, 1))
+    if len(out) != total:
+        raise RuntimeError("Public merged PR total mismatch: total_count=%d, rows=%d" % (total, len(out)))
+    return out, total
 
 
 _stars = {}
@@ -73,10 +128,8 @@ def day(d):
 
 
 def main():
-    all_prs = merged_prs()
-    # Headline total counts every repo, so it matches the logged-out search
-    # is:pr is:merged author:hakarrr that the README links to.
-    total = len(all_prs)
+    all_prs, total = merged_prs()
+    # Headline is the exact public merged-PR total, matching the logged-out profile link.
     # Rows, repo count and the org headers stay external-only: repositories
     # this account does not own.
     prs = [(r, t) for r, t in all_prs if r.split("/")[0].lower() != USER]
@@ -152,7 +205,7 @@ def main():
     speed = (
         "<p>\n  <strong>%d</strong> merged PRs<br>\n"
         "  <sub>%s to %s, from the first merge to today. Merged PRs only, from GitHub search "
-        "<code>is:pr is:merged author:hakarrr</code> (%d logged out). Outside this account's own "
+        "<code>is:pr is:merged author:hakarrr is:public</code> (%d logged out). Outside this account's own "
         "repositories: %d, across %d repositories (<code>-user:hakarrr</code>).</sub>\n</p>"
         % (total, day(first), date_to, total, len(prs), len(counts)))
     summary = (
@@ -169,4 +222,5 @@ def main():
     print(total, days, len(counts), top, pd_stars)
 
 
-main()
+if __name__ == "__main__":
+    main()
