@@ -2,21 +2,21 @@
 
 <!-- live:summary -->
 <p>
-  <strong>918</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>92</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 16, 2026</sub>
+  <strong>924</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>92</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 17, 2026</sub>
 </p>
 <!-- /live:summary -->
 
 <table>
   <tr>
     <td width="50%" valign="top">
-<a href="https://github.com/projectdiscovery"><img src="https://github.com/projectdiscovery.png?size=160" width="56" height="56" align="absmiddle" alt="ProjectDiscovery logo"></a> <a href="https://github.com/projectdiscovery"><strong>ProjectDiscovery</strong></a> · 458 merged PRs · <img src="https://img.shields.io/badge/stars%20across%20contributed%20repos-117.0k-ffb700?style=flat" alt="combined stars across the ProjectDiscovery repos contributed to"><br>
-  <a href="https://github.com/projectdiscovery/nuclei"><strong>Nuclei</strong></a> · 165 · &#11088; 33.8k<br>
+<a href="https://github.com/projectdiscovery"><img src="https://github.com/projectdiscovery.png?size=160" width="56" height="56" align="absmiddle" alt="ProjectDiscovery logo"></a> <a href="https://github.com/projectdiscovery"><strong>ProjectDiscovery</strong></a> · 464 merged PRs · <img src="https://img.shields.io/badge/stars%20across%20contributed%20repos-117.0k-ffb700?style=flat" alt="combined stars across the ProjectDiscovery repos contributed to"><br>
+  <a href="https://github.com/projectdiscovery/nuclei"><strong>Nuclei</strong></a> · 169 · &#11088; 33.8k<br>
   <a href="https://github.com/projectdiscovery/nuclei/pull/8093"><code>#8093</code></a> · Cached template verification verdicts are no longer trusted<br>
   <a href="https://github.com/projectdiscovery/nuclei/pull/8370"><code>#8370</code></a> · File, stream and OpenAPI reads are bounded<br>
   <a href="https://github.com/projectdiscovery/nuclei/pull/8369"><code>#8369</code></a> · Fuzz analyzer cookie payloads stay byte-for-byte<br>
-  <sub>+ 162 more</sub><br>
+  <sub>+ 166 more</sub><br>
   <a href="https://github.com/projectdiscovery/katana"><strong>katana</strong></a> · 82 · &#11088; 18.0k<br>
-  <a href="https://github.com/projectdiscovery/httpx"><strong>httpx</strong></a> · 18 · &#11088; 10.8k · <a href="https://github.com/projectdiscovery/httpx/pull/2802"><code>#2802</code></a> · <a href="https://github.com/projectdiscovery/httpx/pull/2791"><code>#2791</code></a> · <a href="https://github.com/projectdiscovery/httpx/pull/2789"><code>#2789</code></a><br>
+  <a href="https://github.com/projectdiscovery/httpx"><strong>httpx</strong></a> · 20 · &#11088; 10.8k · <a href="https://github.com/projectdiscovery/httpx/pull/2802"><code>#2802</code></a> · <a href="https://github.com/projectdiscovery/httpx/pull/2791"><code>#2791</code></a> · <a href="https://github.com/projectdiscovery/httpx/pull/2789"><code>#2789</code></a><br>
   <a href="https://github.com/projectdiscovery/cloudlist"><strong>cloudlist</strong></a> · 16 · &#11088; 1.1k · <a href="https://github.com/projectdiscovery/cloudlist/pull/858"><code>#858</code></a> · <a href="https://github.com/projectdiscovery/cloudlist/pull/843"><code>#843</code></a><br>
   <a href="https://github.com/projectdiscovery/uncover"><strong>uncover</strong></a> · 15 · &#11088; 3.1k · <a href="https://github.com/projectdiscovery/uncover/pull/831"><code>#831</code></a> · <a href="https://github.com/projectdiscovery/uncover/pull/830"><code>#830</code></a><br>
   <sub>+ 162 more across 31 repos</sub><br>
@@ -62,8 +62,8 @@
 <strong>PR Speedrun</strong>
 <!-- live:speedrun -->
 <p>
-  <strong>918</strong> merged PRs<br>
-  <sub>October 25 to December 16, 2026, from the first merge to today. Merged PRs only, from GitHub search <code>is:pr is:merged author:hakarrr is:public</code> (918 logged out). Outside this account's own repositories: 917, across 92 repositories (<code>-user:hakarrr</code>).</sub>
+  <strong>924</strong> merged PRs<br>
+  <sub>October 25 to December 17, 2026, from the first merge to today. Merged PRs only, from GitHub search <code>is:pr is:merged author:hakarrr is:public</code> (924 logged out). Outside this account's own repositories: 923, across 92 repositories (<code>-user:hakarrr</code>).</sub>
 </p>
 <!-- /live:speedrun -->
     </td>
