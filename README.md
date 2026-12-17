@@ -28,15 +28,15 @@ Validated an incoming release’s file list before applying updates, kept protec
 
 <!-- live:summary -->
 <p>
-  <strong>924</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>92</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 17, 2026</sub>
+  <strong>933</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>92</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 17, 2026</sub>
 </p>
 <!-- /live:summary -->
 
 <details>
 <summary>Project breakdown and counting method</summary>
 
-<a href="https://github.com/projectdiscovery"><strong>ProjectDiscovery</strong></a> · 464 merged PRs · <img src="https://img.shields.io/badge/stars%20across%20contributed%20repos-117.0k-ffb700?style=flat" alt="Combined stars of the ProjectDiscovery repositories I contributed to"><br>
-<a href="https://github.com/projectdiscovery/nuclei"><strong>Nuclei</strong></a> · 169 · &#11088; 33.8k<br>
+<a href="https://github.com/projectdiscovery"><strong>ProjectDiscovery</strong></a> · 472 merged PRs · <img src="https://img.shields.io/badge/stars%20across%20contributed%20repos-117.0k-ffb700?style=flat" alt="Combined stars of the ProjectDiscovery repositories I contributed to"><br>
+<a href="https://github.com/projectdiscovery/nuclei"><strong>Nuclei</strong></a> · 177 · &#11088; 33.9k<br>
 <a href="https://github.com/projectdiscovery/katana"><strong>Katana</strong></a> · 82 · &#11088; 18.0k<br>
 <a href="https://github.com/projectdiscovery/httpx"><strong>httpx</strong></a> · 20 · &#11088; 10.8k<br>
 <a href="https://github.com/projectdiscovery/cloudlist"><strong>Cloudlist</strong></a> · 16 · &#11088; 1.1k<br>
@@ -44,13 +44,13 @@ Validated an incoming release’s file list before applying updates, kept protec
 <sub>+ 162 more across 31 repos</sub>
 
 <a href="https://github.com/career-ops-hq/career-ops"><strong>career-ops</strong></a> · 166 merged PRs<br>
-<a href="https://github.com/radareorg/radare2"><strong>radare2</strong></a> · 95 merged PRs<br>
+<a href="https://github.com/radareorg/radare2"><strong>radare2</strong></a> · 96 merged PRs<br>
 <a href="https://github.com/soxoj/maigret"><strong>Maigret</strong></a> · 83 merged PRs
 
 <!-- live:speedrun -->
 <p>
-  <strong>924</strong> public merged PRs<br>
-  <sub>Oct 25–Dec 17, 2026. Source: GitHub’s public merged-PR search. Of these, 923 were outside my own repositories.</sub>
+  <strong>933</strong> merged PRs<br>
+  <sub>October 25 to December 17, 2026, from the first merge to today. Merged PRs only, from GitHub search <code>is:pr is:merged author:hakarrr is:public</code> (933 logged out). Outside this account's own repositories: 932, across 92 repositories (<code>-user:hakarrr</code>).</sub>
 </p>
 <!-- /live:speedrun -->
 
