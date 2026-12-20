@@ -28,14 +28,14 @@ Validated an incoming release’s file list before applying updates, kept protec
 
 <!-- live:summary -->
 <p>
-  <strong>976</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>92</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 20, 2026</sub>
+  <strong>979</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>93</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 20, 2026</sub>
 </p>
 <!-- /live:summary -->
 
 <details>
 <summary>Project breakdown and counting method</summary>
 
-<a href="https://github.com/projectdiscovery"><strong>ProjectDiscovery</strong></a> · 508 merged PRs · <img src="https://img.shields.io/badge/stars%20across%20contributed%20repos-117.1k-ffb700?style=flat" alt="Combined stars of the ProjectDiscovery repositories I contributed to"><br>
+<a href="https://github.com/projectdiscovery"><strong>ProjectDiscovery</strong></a> · 508 merged PRs · <img src="https://img.shields.io/badge/stars%20across%20contributed%20repos-117.2k-ffb700?style=flat" alt="Combined stars of the ProjectDiscovery repositories I contributed to"><br>
 <a href="https://github.com/projectdiscovery/nuclei"><strong>Nuclei</strong></a> · 207 · &#11088; 33.9k<br>
 <a href="https://github.com/projectdiscovery/katana"><strong>Katana</strong></a> · 82 · &#11088; 18.0k<br>
 <a href="https://github.com/projectdiscovery/httpx"><strong>httpx</strong></a> · 26 · &#11088; 10.8k<br>
@@ -45,12 +45,12 @@ Validated an incoming release’s file list before applying updates, kept protec
 
 <a href="https://github.com/career-ops-hq/career-ops"><strong>career-ops</strong></a> · 168 merged PRs<br>
 <a href="https://github.com/radareorg/radare2"><strong>radare2</strong></a> · 96 merged PRs<br>
-<a href="https://github.com/soxoj/maigret"><strong>Maigret</strong></a> · 88 merged PRs
+<a href="https://github.com/soxoj/maigret"><strong>Maigret</strong></a> · 89 merged PRs
 
 <!-- live:speedrun -->
 <p>
-  <strong>976</strong> merged PRs<br>
-  <sub>October 25 to December 20, 2026, from the first merge to today. Merged PRs only, from GitHub search <code>is:pr is:merged author:hakarrr is:public</code> (976 logged out). Outside this account's own repositories: 975, across 92 repositories (<code>-user:hakarrr</code>).</sub>
+  <strong>979</strong> merged PRs<br>
+  <sub>October 25 to December 20, 2026, from the first merge to today. Merged PRs only, from GitHub search <code>is:pr is:merged author:hakarrr is:public</code> (979 logged out). Outside this account's own repositories: 978, across 93 repositories (<code>-user:hakarrr</code>).</sub>
 </p>
 <!-- /live:speedrun -->
 
