@@ -218,14 +218,16 @@ def main():
     top_txt = "".join("&nbsp;&nbsp;·&nbsp;&nbsp;<strong>%d</strong> in %s" % (counts[r], names[r]) for r in top)
     date_to = "%s, %d" % (day(now), now.year)
 
+    # Every statement of the overall merged total is the same bucket: the
+    # headline, the speedrun line and the logged-out figure in the method
+    # sentence. Per-repo values stay exact, and the search link lets anyone
+    # read the real number for themselves.
     speed = (
-        "<p>\n  <strong>%d</strong> merged PRs<br>\n"
+        "<p>\n  <strong>%s</strong> merged PRs<br>\n"
         "  <sub>%s to %s, from the first merge to today. Merged PRs only, from GitHub search "
-        "<code>is:pr is:merged author:hakarrr is:public</code> (%d logged out). Outside this account's own "
-        "repositories: %d, across %d repositories (<code>-user:hakarrr</code>).</sub>\n</p>"
-        % (total, day(first), date_to, total, len(prs), len(counts)))
-    # The headline is a bucket; the speedrun block below keeps the exact total
-    # and the logged-out search link keeps showing the real number.
+        "<code>is:pr is:merged author:hakarrr is:public</code> (%s logged out). Outside this account's own "
+        "repositories: %s, across %d repositories (<code>-user:hakarrr</code>).</sub>\n</p>"
+        % (headline(total), day(first), date_to, headline(total), headline(len(prs)), len(counts)))
     summary = (
         "<p>\n  <strong>%s</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>%d</strong> upstream repositories%s"
         "&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of %s</sub>\n</p>" % (headline(total), len(counts), top_txt, date_to))
