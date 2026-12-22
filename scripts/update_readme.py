@@ -123,6 +123,22 @@ def k(n):
     return "%.1fk" % (n / 1000.0)
 
 
+def headline(n):
+    """Headline merged-PR count as a bucket rather than an exact number.
+
+    Floor to the nearest hundred, express in thousands with one decimal, drop
+    a trailing .0 and append a plus: 1035 -> "1k+", 1100 -> "1.1k+",
+    1264 -> "1.2k+". Below a thousand the bucket is the floored hundreds
+    ("950+"), since "0.9k+" reads wrong.
+    """
+    if n < 1000:
+        return "%d+" % (n // 100 * 100)
+    text = "%.1f" % ((n // 100) / 10.0)
+    if text.endswith(".0"):
+        text = text[:-2]
+    return text + "k+"
+
+
 def day(d):
     return "%s %d" % (d.strftime("%B"), d.day)
 
@@ -208,9 +224,11 @@ def main():
         "<code>is:pr is:merged author:hakarrr is:public</code> (%d logged out). Outside this account's own "
         "repositories: %d, across %d repositories (<code>-user:hakarrr</code>).</sub>\n</p>"
         % (total, day(first), date_to, total, len(prs), len(counts)))
+    # The headline is a bucket; the speedrun block below keeps the exact total
+    # and the logged-out search link keeps showing the real number.
     summary = (
-        "<p>\n  <strong>%d</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>%d</strong> upstream repositories%s"
-        "&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of %s</sub>\n</p>" % (total, len(counts), top_txt, date_to))
+        "<p>\n  <strong>%s</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>%d</strong> upstream repositories%s"
+        "&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of %s</sub>\n</p>" % (headline(total), len(counts), top_txt, date_to))
 
     for key, body in (("speedrun", speed), ("summary", summary)):
         pat = r"(<!-- live:%s -->\n).*?(\n<!-- /live:%s -->)" % (key, key)
