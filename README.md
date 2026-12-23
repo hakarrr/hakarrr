@@ -35,17 +35,17 @@ Validated an incoming release’s file list before applying updates, kept protec
 <details>
 <summary>Project breakdown and counting method</summary>
 
-<a href="https://github.com/projectdiscovery"><strong>ProjectDiscovery</strong></a> · 532 merged PRs · <img src="https://img.shields.io/badge/stars%20across%20contributed%20repos-117.3k-ffb700?style=flat" alt="Combined stars of the ProjectDiscovery repositories I contributed to"><br>
-<a href="https://github.com/projectdiscovery/nuclei"><strong>Nuclei</strong></a> · 229 · &#11088; 34.0k<br>
-<a href="https://github.com/projectdiscovery/katana"><strong>Katana</strong></a> · 82 · &#11088; 18.0k<br>
+<a href="https://github.com/projectdiscovery"><strong>ProjectDiscovery</strong></a> · 537 merged PRs · <img src="https://img.shields.io/badge/stars%20across%20contributed%20repos-117.3k-ffb700?style=flat" alt="Combined stars of the ProjectDiscovery repositories I contributed to"><br>
+<a href="https://github.com/projectdiscovery/nuclei"><strong>Nuclei</strong></a> · 233 · &#11088; 34.0k<br>
+<a href="https://github.com/projectdiscovery/katana"><strong>Katana</strong></a> · 83 · &#11088; 18.0k<br>
 <a href="https://github.com/projectdiscovery/httpx"><strong>httpx</strong></a> · 27 · &#11088; 10.8k<br>
 <a href="https://github.com/projectdiscovery/cloudlist"><strong>Cloudlist</strong></a> · 16 · &#11088; 1.1k<br>
 <a href="https://github.com/projectdiscovery/uncover"><strong>Uncover</strong></a> · 15 · &#11088; 3.1k<br>
 <sub>+ 163 more across 31 repos</sub>
 
-<a href="https://github.com/career-ops-hq/career-ops"><strong>career-ops</strong></a> · 178 merged PRs<br>
+<a href="https://github.com/career-ops-hq/career-ops"><strong>career-ops</strong></a> · 179 merged PRs<br>
 <a href="https://github.com/radareorg/radare2"><strong>radare2</strong></a> · 96 merged PRs<br>
-<a href="https://github.com/soxoj/maigret"><strong>Maigret</strong></a> · 98 merged PRs
+<a href="https://github.com/soxoj/maigret"><strong>Maigret</strong></a> · 99 merged PRs
 
 <!-- live:speedrun -->
 <p>
