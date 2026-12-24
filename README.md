@@ -28,7 +28,7 @@ Validated an incoming release’s file list before applying updates, kept protec
 
 <!-- live:summary -->
 <p>
-  <strong>1.1k+</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>93</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 24, 2026</sub>
+  <strong>1.1k+</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>93</strong> upstream repositories&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of December 25, 2026</sub>
 </p>
 <!-- /live:summary -->
 
@@ -43,14 +43,14 @@ Validated an incoming release’s file list before applying updates, kept protec
 <a href="https://github.com/projectdiscovery/uncover"><strong>Uncover</strong></a> · 15 · &#11088; 3.1k<br>
 <sub>+ 163 more across 31 repos</sub>
 
-<a href="https://github.com/career-ops-hq/career-ops"><strong>career-ops</strong></a> · 181 merged PRs<br>
+<a href="https://github.com/career-ops-hq/career-ops"><strong>career-ops</strong></a> · 184 merged PRs<br>
 <a href="https://github.com/radareorg/radare2"><strong>radare2</strong></a> · 96 merged PRs<br>
 <a href="https://github.com/soxoj/maigret"><strong>Maigret</strong></a> · 106 merged PRs
 
 <!-- live:speedrun -->
 <p>
   <strong>1.1k+</strong> merged PRs<br>
-  <sub>October 25 to December 24, 2026, from the first merge to today. Merged PRs only, from GitHub search <code>is:pr is:merged author:hakarrr is:public</code> (1.1k+ logged out). Outside this account's own repositories: 1k+, across 93 repositories (<code>-user:hakarrr</code>).</sub>
+  <sub>October 25 to December 25, 2026, from the first merge to today. Merged PRs only, from GitHub search <code>is:pr is:merged author:hakarrr is:public</code> (1.1k+ logged out). Outside this account's own repositories: 1.1k+, across 93 repositories (<code>-user:hakarrr</code>).</sub>
 </p>
 <!-- /live:speedrun -->
 
