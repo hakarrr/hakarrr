@@ -10,15 +10,6 @@ USER = "hakarrr"
 README = "README.md"
 IST = timezone(timedelta(hours=5, minutes=30))
 
-# Repos listed as rows in the ProjectDiscovery cell; the "+ N more across M repos"
-# line covers every other ProjectDiscovery repo contributed to.
-PD_SHOWN = [
-    "projectdiscovery/nuclei",
-    "projectdiscovery/katana",
-    "projectdiscovery/httpx",
-    "projectdiscovery/cloudlist",
-    "projectdiscovery/uncover",
-]
 
 
 def api(url):
@@ -143,104 +134,49 @@ def day(d):
     return "%s %d" % (d.strftime("%B"), d.day)
 
 
+FEATURED = [
+    {"name": "Maigret", "target": "soxoj/maigret", "scope": "repo"},
+    {"name": "ProjectDiscovery", "target": "projectdiscovery", "scope": "org"},
+    {"name": "career-ops", "target": "career-ops-hq/career-ops", "scope": "repo"},
+    {"name": "radare2", "target": "radareorg/radare2", "scope": "repo"},
+    {"name": "ARTeX", "target": "BaaRai/ARTeX", "scope": "repo",
+        "logo": "https://raw.githubusercontent.com/BaaRai/ARTeX/main/web/src/app/icon.png"},
+]     
+
+
+def project_count(project, counts):
+    target = project["target"].lower()
+    if project["scope"] == "org":
+        return sum(n for repo, n in counts.items() if repo.startswith(target + "/"))
+    return counts[target]
+
+
+def render_project(project, count):
+    name = project["name"]
+    target = project["target"]
+    owner = target.split("/")[0]
+    logo = project.get("logo", f"https://github.com/{owner}.png?size=96")
+    return (
+        f'<td align="center" width="20%"><a href="https://github.com/{target}">'
+        f'<img src="{logo}" width="48" alt="{name}"/><br/>'
+        f'<strong>{name}</strong></a><br/>{count} merged PRs</td>'
+    )
+
+
 def main():
+    from collections import Counter
     all_prs, total = merged_prs()
-    # Headline is the exact public merged-PR total, matching the logged-out profile link.
-    # Rows, repo count and the org headers stay external-only: repositories
-    # this account does not own.
     prs = [(r, t) for r, t in all_prs if r.split("/")[0].lower() != USER]
-    now = datetime.now(IST)
-    # The profile counts GitHub merges only (is:merged), by his decision on
-    # 11 December 2026: nothing inferred, nothing landed by hand. Hand-applied
-    # landings that closed without a GitHub merge are deliberately out, and the
-    # radare2 commits that never had a PR are not PRs at all. Do not add a
-    # hand-landed constant back here. Rows aggregate by exact repo, so radare2
-    # never picks up radareorg/radare2-testbins, which stays in the total.
-    first = min(t for _, t in all_prs).astimezone(IST)
-    days = (now.date() - first.date()).days + 1
-    counts = {}
-    for repo, _ in prs:
-        counts[repo.lower()] = counts.get(repo.lower(), 0) + 1
+    counts = Counter(repo.lower() for repo, _ in prs)
+    cells = "".join(render_project(p, project_count(p, counts)) for p in FEATURED)
 
+    bodies = {"orgs": "<table><tr>" + cells + "</tr></table>", "summary": f'<p><strong>{headline(total)}</strong> merged PRs · <strong>{len(set(r.lower() for r, _ in prs))}</strong> upstream repositories</p>'}
     text = open(README, encoding="utf-8").read()
-    names = {}
-    for repo in counts:
-        names[repo] = repo.split("/")[1]
-    names["projectdiscovery"] = "ProjectDiscovery"
-
-    # per-repo rows: <a href=".../ORG/REPO"><strong>NAME</strong></a> · N · ⭐ 12.3k
-    def repo_row(m):
-        key = m.group(2).lower()
-        return "%s%d%s%s" % (m.group(1), counts.get(key, 0), m.group(3), k(stars(key)))
-    text = re.sub(r'(<a href="https://github\.com/([^/"]+/[^/"]+)"><strong>[^<]*</strong></a> · )\d+( · &#11088; )[\d.]+k',
-                  repo_row, text)
-
-    # headers: repo header = that repo; org header = real total across every repo in that org
-    def header(m):
-        key = m.group(2).lower()
-        if "/" in key:
-            n = counts.get(key, 0)
-        else:
-            n = sum(c for r, c in counts.items() if r.startswith(key + "/"))
-        return "%s%d%s" % (m.group(1), n, m.group(3))
-    text = re.sub(r'(<a href="https://github\.com/([^"]+)"><strong>[^<]*</strong></a> · )\d+( merged PRs)', header, text)
-
-    # "+ N more" = repo count minus the PR links shown for it
-    def more(m):
-        before = text_so_far[:m.start()]
-        last = list(re.finditer(r'· (\d+)(?: merged PRs)? ·', before))[-1]
-        shown = len(re.findall(r'<code>#', before[last.end():]))
-        return "<sub>+ %d more</sub>" % (int(last.group(1)) - shown)
-    text_so_far = text
-    text = re.sub(r'<sub>\+ \d+ more</sub>', more, text)
-
-    # ProjectDiscovery: combined stars across every PD repo contributed to,
-    # and the merged/repo remainder below the rows shown.
-    pd = [r for r in counts if r.startswith("projectdiscovery/")]
-    pd_stars = sum(stars(r) for r in pd)
-
-    def badge(m):
-        return m.group(1) + k(pd_stars) + m.group(2)
-    text, n = re.subn(r'(stars%20across%20contributed%20repos-)[\d.]+k(-ffb700)', badge, text)
-    if n != 1:
-        raise SystemExit("PD stars badge missing")
-
-    rest_merged = sum(counts[r] for r in pd) - sum(counts.get(r, 0) for r in PD_SHOWN)
-    rest_repos = len(pd) - len(PD_SHOWN)
-
-    def across(m):
-        return "<sub>+ %d more across %d repos</sub>" % (rest_merged, rest_repos)
-    text, n = re.subn(r'<sub>\+ \d+ more across \d+ repos</sub>', across, text)
-    if n != 1:
-        raise SystemExit("PD remainder line missing")
-
-    top = []
-    top_txt = "".join("&nbsp;&nbsp;·&nbsp;&nbsp;<strong>%d</strong> in %s" % (counts[r], names[r]) for r in top)
-    date_to = "%s, %d" % (day(now), now.year)
-
-    # Every statement of the overall merged total is the same bucket: the
-    # headline, the speedrun line and the logged-out figure in the method
-    # sentence. Per-repo values stay exact, and the search link lets anyone
-    # read the real number for themselves.
-    speed = (
-        "<p>\n  <strong>%s</strong> merged PRs<br>\n"
-        "  <sub>%s to %s, from the first merge to today. Merged PRs only, from GitHub search "
-        "<code>is:pr is:merged author:hakarrr is:public</code> (%s logged out). Outside this account's own "
-        "repositories: %s, across %d repositories (<code>-user:hakarrr</code>).</sub>\n</p>"
-        % (headline(total), day(first), date_to, headline(total), headline(len(prs)), len(counts)))
-    summary = (
-        "<p>\n  <strong>%s</strong> merged PRs&nbsp;&nbsp;·&nbsp;&nbsp;<strong>%d</strong> upstream repositories%s"
-        "&nbsp;&nbsp;·&nbsp;&nbsp;<sub>as of %s</sub>\n</p>" % (headline(total), len(counts), top_txt, date_to))
-
-    for key, body in (("speedrun", speed), ("summary", summary)):
-        pat = r"(<!-- live:%s -->\n).*?(\n<!-- /live:%s -->)" % (key, key)
-        text, n = re.subn(pat, lambda m: m.group(1) + body + m.group(2), text, flags=re.S)
-        if n != 1:
-            raise SystemExit("marker missing: " + key)
-
+    for key, body in bodies.items():
+        pattern = r"(<!-- live:%s -->).*?(<!-- /live:%s -->)" % (key, key)
+        text, n = re.subn(pattern, lambda m: m.group(1) + body + m.group(2), text, flags=re.S)
+        if n != 1: raise SystemExit("Marker missing: " + key)
     open(README, "w", encoding="utf-8").write(text)
-    print(total, days, len(counts), top, pd_stars)
-
 
 if __name__ == "__main__":
     main()
